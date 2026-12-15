@@ -1,14 +1,14 @@
 {
   "listingId": "lst_454f05d21f",
-  "version": 7,
+  "version": 8,
   "approvedBy": "SDA Home Choices",
   "approvedById": "listings-manager",
-  "approvedAt": "2026-11-24T04:22:41.897Z",
+  "approvedAt": "2026-12-15T01:05:43.892Z",
   "firstPublishedAt": "2026-11-05T12:29:09.094Z",
   "commercialStatus": "available",
   "featured": true,
-  "sourceEditedAt": "2026-11-08T04:37:00.000Z",
-  "contentHash": "a9126fbeef8a4f6f3d705c97fb70d52e2697c3ddba6bb4ed2411263b303481ce",
+  "sourceEditedAt": "2026-11-28T02:32:00.000Z",
+  "contentHash": "3deb815015b864babc47b52b962b724dd1430ec928daf3d61e8da301d3c36269",
   "content": {
     "slug": "rutherford-grove-armstrong-creek-vic",
     "type": "property",
@@ -17,7 +17,7 @@
       "An opportunity to secure a fully occupied, established Improved Liveability (IL) Specialist Disability Accommodation investment in Armstrong Creek, within the growing Geelong region.",
       "This is a purpose-built, three-participant SDA home with Onsite Overnight Assistance (OOA), enrolled with the NDIA since August 2021.",
       "The property operates under existing SDA provider arrangements and offers investors an established income stream without the initial participant placement and lease-up risks associated with newly developed SDA properties.",
-      "Investment summary:\n- Gross income: 164,435 p.a. (FY26)\n- Net operating income: 132,704 p.a. (FY26)\n- Fully occupied with 3 SDA participants\n- NDIA-enrolled Improved Liveability accommodation\n- Enrolled in August 2021\n- Existing SDA provider arrangements\n- Income supported by NDIS SDA funding and participant contributions",
+      "Investment summary:\n- Gross income: $164,435 p.a. (FY26)\n- Net operating income: $132,704 p.a. (FY26)\n- Fully occupied with 3 SDA participants\n- NDIA-enrolled Improved Liveability accommodation\n- Enrolled in August 2021\n- Existing SDA provider arrangements\n- Income supported by NDIS SDA funding and participant contributions",
       "Property summary:\n- Purpose-built Specialist Disability Accommodation\n- Improved Liveability (IL) design category\n- 3 participant places plus OOA\n- Designed to support participants with disability\n- Established SDA enrolment and operating arrangements\n- Located within the Armstrong Creek residential growth corridor",
       "Positioned in one of Geelong's major residential growth areas, the property benefits from access to local shopping, healthcare, community facilities and disability support services. Armstrong Creek is strategically located between central Geelong and the Surf Coast, with convenient connections to the broader Geelong region. The established residential catchment and access to essential services provide a practical setting for long-term specialist disability accommodation."
     ],
@@ -162,18 +162,22 @@
       "tenure": "Tenanted investment",
       "annualIncomeAud": 164435,
       "incomeType": "gross",
-      "yieldPct": 11.1,
+      "yieldPct": 12,
       "yieldType": "net",
       "basis": "actual",
       "providerArrangement": "Experienced SDA provider arrangement",
       "approval": {
-        "valuesHash": "84e5198e588e9ec66d38b170b83e7b08702ab8acb14b244a01271ffdd7bbfee4",
+        "valuesHash": "8c2c7cdc88035e28d582e946cae9830d8058ef68bda0c611bcbe83b5c9975590",
         "provider": true,
         "victorian": true
       }
     },
     "marketing": {
       "agency": "sdahc"
+    },
+    "descriptionApproval": {
+      "textHash": "0a1273948944df0a755e47e0f108ac8440924d546e12091b2f75ab2f70daa280",
+      "victorian": true
     }
   }
 }
