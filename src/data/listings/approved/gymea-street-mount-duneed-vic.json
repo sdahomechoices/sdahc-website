@@ -1,14 +1,14 @@
 {
   "listingId": "lst_43ff52303a",
-  "version": 1,
+  "version": 2,
   "approvedBy": "SDA Home Choices",
   "approvedById": "listings-manager",
-  "approvedAt": "2026-12-15T01:29:49.720Z",
+  "approvedAt": "2026-12-15T01:32:28.644Z",
   "firstPublishedAt": "2026-12-15T01:29:49.720Z",
   "commercialStatus": "available",
   "featured": false,
   "sourceEditedAt": "2026-11-28T02:32:00.000Z",
-  "contentHash": "8838fe0a8d8928ac9071fbecf166491515ab80d684c1c6e081fe68a9b4fe49be",
+  "contentHash": "a5090003249a38165b5f63e4defc358c1622c7f0441f5b7a90875bfab3f4a3aa",
   "content": {
     "slug": "gymea-street-mount-duneed-vic",
     "type": "property",
@@ -20,11 +20,9 @@
       "Located in Mount Duneed, Victoria, within the Greater Geelong region, the property provides an opportunity to acquire an established, income-producing SDA investment with proven financial performance and an established leasing and occupancy position.",
       "Contact SDA Home Choices for further information, pricing and supporting investment documentation."
     ],
-    "address": {
-      "street": "Gymea Street",
-      "suburb": "Mount Duneed",
-      "state": "VIC",
-      "postcode": "3217"
+    "location": {
+      "label": "Mount Duneed VIC",
+      "state": "VIC"
     },
     "pricing": {
       "mode": "contact_agent"
