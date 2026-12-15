@@ -1,21 +1,21 @@
 {
   "listingId": "lst_94fe48835b",
-  "version": 3,
+  "version": 4,
   "approvedBy": "SDA Home Choices",
   "approvedById": "listings-manager",
-  "approvedAt": "2026-11-16T19:09:01.441Z",
+  "approvedAt": "2026-12-15T01:11:14.535Z",
   "firstPublishedAt": "2026-11-09T15:39:12.976Z",
   "commercialStatus": "available",
   "featured": false,
-  "sourceEditedAt": "2026-11-16T18:17:00.000Z",
-  "contentHash": "77e53f5636041efb80feee99a25b9c02d999d0201c155d70eacd300c86ac557e",
+  "sourceEditedAt": "2026-11-28T02:32:00.000Z",
+  "contentHash": "8384ad1e1ab1a72460e4d7f0df001e75bff391f2b5d8a0561dcc360a5e74a41b",
   "content": {
     "slug": "sheppard-street-shepparton-vic",
     "type": "property",
     "title": "Shepparton VIC",
     "description": [
-      "An Improved Liveability (IL) Specialist Disability Accommodation investment opportunity in Shepparton, Victoria, fully leased and fully occupied, offering a 9.9% Net ROI based on FY26 actual figures.",
-      "Investment summary:\n- Net ROI: 9.9%\n- FY26 actual gross income: $135,188 per annum\n- FY26 actual net income: $99,509 per annum\n- Fully leased and fully occupied\n- Three SDA participant places with Onsite Overnight Assistance (OOA)",
+      "An Improved Liveability (IL) Specialist Disability Accommodation investment opportunity in Shepparton, Victoria, fully leased and fully occupied, offering a 10.5% Net ROI based on FY26 actual figures.",
+      "Investment summary:\n- Net ROI: 10.5%\n- FY26 actual gross income: $135,188 per annum\n- FY26 actual net income: $99,509 per annum\n- Fully leased and fully occupied\n- Three SDA participant places with Onsite Overnight Assistance (OOA)",
       "Property summary:\n- Improved Liveability (IL) SDA design category\n- Three participant places plus OOA\n- Single lock-up garage\n- Land area: 400 m²\n- Floor area: 177 m²",
       "Located in Shepparton, Victoria, the property provides an opportunity to acquire an SDA investment with an established leasing and occupancy position.",
       "Contact SDA Home Choices for further information, pricing and supporting investment documentation."
@@ -227,16 +227,16 @@
       "occupancyStatus": "fully_occupied",
       "annualIncomeAud": 135188,
       "incomeType": "gross",
-      "yieldPct": 9.9,
+      "yieldPct": 10.5,
       "yieldType": "net",
       "basis": "actual",
       "approval": {
-        "valuesHash": "a0f406041f91aa9d5fbb6452b05127976302daa5cce16e56e11de050daf7178f",
+        "valuesHash": "b29061fb75ca012d0c83441accc1ef877c060252efd4a34a625eff1432bef01e",
         "victorian": true
       }
     },
     "descriptionApproval": {
-      "textHash": "d83ec78525033000b479adf69139a5d930c6dd6d51d9c7dcbbf6ce5274342310",
+      "textHash": "d36efe24ae24a4a5f5d64c6123a72b2277f048356c1641804f995701d41fcb16",
       "victorian": true
     }
   }
