@@ -1,0 +1,203 @@
+{
+  "listingId": "lst_43ff52303a",
+  "version": 1,
+  "approvedBy": "SDA Home Choices",
+  "approvedById": "listings-manager",
+  "approvedAt": "2026-12-15T01:29:49.720Z",
+  "firstPublishedAt": "2026-12-15T01:29:49.720Z",
+  "commercialStatus": "available",
+  "featured": false,
+  "sourceEditedAt": "2026-11-28T02:32:00.000Z",
+  "contentHash": "8838fe0a8d8928ac9071fbecf166491515ab80d684c1c6e081fe68a9b4fe49be",
+  "content": {
+    "slug": "gymea-street-mount-duneed-vic",
+    "type": "property",
+    "title": "Mount Duneed",
+    "description": [
+      "A High Physical Support (HPS) Specialist Disability Accommodation investment opportunity in Mount Duneed, Victoria, fully leased and fully occupied, offering an indicative 12.0% Net ROI based on FY26 financial performance.",
+      "Investment summary:\n- Net ROI: 12.0%\n- FY26 actual gross income: $166,530 per annum\n- FY26 net operating income: $126,338 per annum\n- Fully leased and fully occupied\n- Two SDA participant places with Onsite Overnight Assistance (OOA)\n- Existing flow-Fully managed by an established SDA provider",
+      "Property summary:\n- High Physical Support (HPS) SDA design category\n- Two participant places plus OOA\n- Single lock-up garage\n- Two participant bedrooms with ensuites\n- Separate lounge and open-plan kitchen, living and dining area\n- SDA Final-as-Built Assessment completed in October 2023",
+      "Located in Mount Duneed, Victoria, within the Greater Geelong region, the property provides an opportunity to acquire an established, income-producing SDA investment with proven financial performance and an established leasing and occupancy position.",
+      "Contact SDA Home Choices for further information, pricing and supporting investment documentation."
+    ],
+    "address": {
+      "street": "Gymea Street",
+      "suburb": "Mount Duneed",
+      "state": "VIC",
+      "postcode": "3217"
+    },
+    "pricing": {
+      "mode": "contact_agent"
+    },
+    "sda": {
+      "designCategories": [
+        "HPS"
+      ],
+      "buildingType": "House",
+      "bedrooms": 2,
+      "residentPlaces": 2,
+      "ooa": "OOA"
+    },
+    "photos": [
+      {
+        "id": "52edf00992b3",
+        "alt": "Photograph 1 of 6 of the property",
+        "width": 1448,
+        "height": 1086,
+        "accent": "teal",
+        "variants": [
+          {
+            "w": 480,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/52edf00992b3-480.webp"
+          },
+          {
+            "w": 960,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/52edf00992b3-960.webp"
+          },
+          {
+            "w": 1448,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/52edf00992b3-1448.webp"
+          }
+        ],
+        "privacyReviewed": true
+      },
+      {
+        "id": "67097a96e749",
+        "alt": "Photograph 2 of 6 of the property",
+        "width": 2800,
+        "height": 1862,
+        "accent": "slate",
+        "variants": [
+          {
+            "w": 480,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/67097a96e749-480.webp"
+          },
+          {
+            "w": 960,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/67097a96e749-960.webp"
+          },
+          {
+            "w": 1600,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/67097a96e749-1600.webp"
+          }
+        ],
+        "privacyReviewed": true
+      },
+      {
+        "id": "992601448263",
+        "alt": "Photograph 3 of 6 of the property",
+        "width": 2800,
+        "height": 1863,
+        "accent": "slate",
+        "variants": [
+          {
+            "w": 480,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/992601448263-480.webp"
+          },
+          {
+            "w": 960,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/992601448263-960.webp"
+          },
+          {
+            "w": 1600,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/992601448263-1600.webp"
+          }
+        ],
+        "privacyReviewed": true
+      },
+      {
+        "id": "5fefa2f7a5ee",
+        "alt": "Photograph 4 of 6 of the property",
+        "width": 2800,
+        "height": 1864,
+        "accent": "slate",
+        "variants": [
+          {
+            "w": 480,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/5fefa2f7a5ee-480.webp"
+          },
+          {
+            "w": 960,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/5fefa2f7a5ee-960.webp"
+          },
+          {
+            "w": 1600,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/5fefa2f7a5ee-1600.webp"
+          }
+        ],
+        "privacyReviewed": true
+      },
+      {
+        "id": "1836c4508d53",
+        "alt": "Photograph 5 of 6 of the property",
+        "width": 2800,
+        "height": 1863,
+        "accent": "slate",
+        "variants": [
+          {
+            "w": 480,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/1836c4508d53-480.webp"
+          },
+          {
+            "w": 960,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/1836c4508d53-960.webp"
+          },
+          {
+            "w": 1600,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/1836c4508d53-1600.webp"
+          }
+        ],
+        "privacyReviewed": true
+      },
+      {
+        "id": "e1a592d631ac",
+        "alt": "Photograph 6 of 6 of the property",
+        "width": 3507,
+        "height": 2478,
+        "accent": "slate",
+        "variants": [
+          {
+            "w": 480,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/e1a592d631ac-480.webp"
+          },
+          {
+            "w": 960,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/e1a592d631ac-960.webp"
+          },
+          {
+            "w": 1600,
+            "src": "https://leojshpooxhtztim.public.blob.vercel-storage.com/lst_43ff52303a/e1a592d631ac-1600.webp"
+          }
+        ],
+        "privacyReviewed": true
+      }
+    ],
+    "property": {
+      "bathrooms": 2,
+      "carSpaces": 2,
+      "floorAreaM2": 201.2,
+      "landAreaM2": 325,
+      "parking": "Single Garage"
+    },
+    "investment": {
+      "leaseStatus": "fully_leased",
+      "occupancyStatus": "fully_occupied",
+      "tenure": "Fully Occupied",
+      "annualIncomeAud": 166530,
+      "incomeType": "gross",
+      "yieldPct": 12,
+      "yieldType": "net",
+      "basis": "actual",
+      "providerArrangement": "Experienced SDA provider arrangement",
+      "approval": {
+        "valuesHash": "be1bbd09f1f141acbdfa2e3aff61844ed6fd8f2207f5f1e5fad00da9af21f331",
+        "provider": true,
+        "victorian": true
+      }
+    },
+    "descriptionApproval": {
+      "textHash": "d0b6a3019887b442a438157f15cf67fc67b26d4090d46a6743773d62f428252f",
+      "victorian": true
+    }
+  }
+}
