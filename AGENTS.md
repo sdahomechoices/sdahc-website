@@ -36,7 +36,7 @@ Rules for every change in this repo.
 - After a production deploy that changes content, run `npm run indexnow` (or `npm run indexnow -- /path/`) to notify Bing and Copilot.
 
 ## Stack
-- Astro, static output, deployed on Vercel via git push. No database. The only server-side pieces (added in a later step) are serverless handlers for the contact form and the report gate.
+- Astro, static output, deployed on Vercel via git push. No database. The server-side pieces are the serverless handlers in `src/pages/api/`.
 
 ## Development
 
