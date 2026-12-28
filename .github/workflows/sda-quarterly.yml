@@ -30,7 +30,7 @@ jobs:
         name: Reconcile all quarters before proposing publication
         run: |
           python scripts/sda/update.py
-          git add data/sda src/data public/llms.txt
+          git add data/sda src/data/sda-*.json src/data/page-dates.json public/llms.txt
           if ! git diff --cached --quiet; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

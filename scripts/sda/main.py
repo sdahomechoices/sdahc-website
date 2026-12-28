@@ -200,5 +200,3 @@ def run():
         print(key, x['alerts'])
         write(ROOT / 'history' / (key + '.json'), x)
     return series
-
-
