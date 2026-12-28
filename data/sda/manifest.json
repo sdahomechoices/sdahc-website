@@ -1,0 +1,20 @@
+{
+  "2026-03-31": {
+    "url": "https://dataresearch.ndis.gov.au/media/4527/download?attachment",
+    "quarter": "Q3 2025-26",
+    "sha256": "07da6697639db00fd19c6e6faa34c469d081df025631399a87f5383e3248b726",
+    "downloaded": "2026-12-28T16:59:02.270605+00:00"
+  },
+  "2026-06-30": {
+    "url": "https://dataresearch.ndis.gov.au/media/4570/download?attachment",
+    "quarter": "Q4 2025-26",
+    "sha256": "e5a570830aec460d1ebb17ccb80834003a612b49bf7c41946e82aee4e187e922",
+    "downloaded": "2026-12-28T16:59:03.823389+00:00"
+  },
+  "2026-09-30": {
+    "url": "https://dataresearch.ndis.gov.au/media/4627/download?attachment",
+    "quarter": "Q1 2026-27",
+    "sha256": "49ea3242931a000d9c220a2434d8c57dacb17a1198ea780ad1b53576c97b1069",
+    "downloaded": "2026-12-28T16:59:04.907557+00:00"
+  }
+}

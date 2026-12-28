@@ -1,0 +1,102 @@
+{
+  "1": {
+    "title": "Table P.1 Active participants with SDA and SIL funding in current NDIS plan",
+    "columns": [
+      "Service District",
+      "Participants with SDA in use",
+      "Participants SDA eligible, not yet using SDA",
+      "Percentage of SDA using participants",
+      "Active participants with SIL supports",
+      "Percentage of SIL participants",
+      "Number of active participants"
+    ]
+  },
+  "2": {
+    "title": "Table P.2 Annualised committed supports in current NDIS plans",
+    "columns": [
+      "State/Territory",
+      "Annualised supports committed to SDA in current plans",
+      "Percentage of supports committed to SDA",
+      "Annualised committed supports for participants with SIL",
+      "Percentage of supports committed to participants with SIL",
+      "Total committed in supports in current plans"
+    ]
+  },
+  "3": {
+    "title": "Table P.3 Active providers of SDA supports by State/Territory",
+    "columns": [
+      "State/Territory",
+      "Providers of SDA supports active in quarter 3, 2025-26"
+    ]
+  },
+  "4": {
+    "title": "Table P.4 Number of Enrolled SDA Dwellings by SA4 Region and Building Type",
+    "columns": [
+      "SA4 Region",
+      "Existing",
+      "Legacy",
+      "New Build",
+      "New Build (refurbished)",
+      "Total"
+    ]
+  },
+  "5": {
+    "title": "Table P.5 Number of Enrolled SDA Dwellings by SA4 Region and Design Category",
+    "columns": [
+      "SA4 Region",
+      "Basic",
+      "Improved Liveability",
+      "High Physical Support",
+      "Robust",
+      "Fully Accessible",
+      "Multi-Design Category",
+      "Total"
+    ]
+  },
+  "6": {
+    "title": "Table P.6 Number of Enrolled SDA Dwellings by SA4 Region and Maximum number of residents",
+    "columns": [
+      "SA4 Region",
+      "1 Resident",
+      "2 Residents",
+      "3 Residents",
+      "4 Residents",
+      "5 Residents",
+      "6+ Residents",
+      "Total"
+    ]
+  },
+  "8": {
+    "title": "Table P.8 Number of Unfinished (Unenrolled) New Build SDA Dwellings by Design Category and SA4 Region",
+    "columns": [
+      "SA4 Region",
+      "Improved Liveability",
+      "High Physical Support",
+      "Robust",
+      "Fully Accessible",
+      "Multi-Design Category",
+      "Total"
+    ]
+  },
+  "9": {
+    "title": "Table P.9 Number of Participants with identified SDA needs by status and SA4 Region",
+    "columns": [
+      "SA4 Region",
+      "Participants with SDA in use",
+      "Participants SDA eligible, not yet using SDA",
+      "Total Participants with SDA in use or SDA eligible (not yet using SDA)"
+    ]
+  },
+  "10": {
+    "title": "Table P.10 Number of Participants with an SDA need by eligible SDA Decision Design Category and SA4 Region",
+    "columns": [
+      "SA4 Region",
+      "Improved Liveability",
+      "High Physical Support",
+      "Robust",
+      "Fully Accessible",
+      "Missing",
+      "Total participants with an SDA need"
+    ]
+  }
+}
