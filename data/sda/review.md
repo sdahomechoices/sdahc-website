@@ -37,6 +37,7 @@ Date | Dwellings | SDA in use | Eligible, unused | Committed AUD | State sum min
 - VIC: d 4013 to 4190, p 5489 to 5576, eligibleUnused 1874 to 1791, f 185262817 to 193208886, r 187 to 197
 - WA: d 1178 to 1254, p 803 to 857, eligibleUnused 1076 to 1024, f 56211795 to 59322706, r 73 to 72
 - AU: d 13779 to 14235, p 16263 to 16644, eligibleUnused 9370 to 9014, f 653361769 to 683826723, r 563 to 585
+- /research/sda-market-nsw/ claims the most active participants. P.9 shows more in use in VIC. Confirm which participant measure the claim refers to.
 - Leader for d: VIC
 - Leader for p: VIC
 - Leader for r: NSW
@@ -52,6 +53,8 @@ Date | Dwellings | SDA in use | Eligible, unused | Committed AUD | State sum min
 - VIC: d 4190 to 4372, p 5576 to 5648, eligibleUnused 1791 to 1705, f 193208886 to 206349611, r 197 to unavailable
 - WA: d 1254 to 1335, p 857 to 904, eligibleUnused 1024 to 977, f 59322706 to 64288442, r 72 to unavailable
 - AU: d 14235 to 14537, p 16644 to 16896, eligibleUnused 9014 to 8688, f 683826723 to 730158395, r 585 to unavailable
+- /research/sda-market-nt/ calls NT the smallest market. P.4 shows fewer dwellings in ACT.
+- /research/sda-market-nsw/ claims the most active participants. P.9 shows more in use in VIC. Confirm which participant measure the claim refers to.
 - Leader for d: VIC
 - Leader for p: VIC
 

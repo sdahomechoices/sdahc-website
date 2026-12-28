@@ -27,14 +27,14 @@ const schema = [{
     creator: { '@type': 'GovernmentOrganization', name: 'National Disability Insurance Agency', url: 'https://www.ndis.gov.au/' },
   },
   variableMeasured: [
-    'Enrolled SDA dwellings',
+    { '@type': 'PropertyValue', name: 'Enrolled SDA dwellings', value: au.d },
     'Enrolled SDA dwellings by state and territory',
     'Participants living in SDA',
     'Participants with SDA funding',
     'Participants not utilising SDA funding',
     'Active SDA providers',
     'High Physical Support share of supply',
-    'Annualised SDA funding in participant plans',
+    { '@type': 'PropertyValue', name: 'Annualised SDA funding in participant plans', value: au.f, unitText: 'AUD' },
   ],
   keywords: ['Specialist Disability Accommodation', 'SDA', 'NDIS', 'SDA dwellings', 'SDA statistics', 'Australia'],
 }];

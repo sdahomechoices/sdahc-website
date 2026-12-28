@@ -63,7 +63,7 @@ class Index(HTMLParser):
             return
         match = re.search(r'(20\d\d)-(\d\d) Q([1-4])', label)
         if not match:
-            require('2026' not in label and '2027' not in label, label)
+            require(not re.search(r'20(?:2[5-9]|[3-9]\d)',label), label)
             return
         y, end, q = map(int, match.groups())
         m = (9, 12, 3, 6)[q-1]
@@ -109,6 +109,8 @@ def extract(key, meta):
     path = RAW / (meta['sha256'] + '.xlsx')
     require(hashlib.sha256(path.read_bytes()).hexdigest() == meta['sha256'], str(path))
     book = workbook(path)
+    require([n for n in book.sheetnames if n.startswith('Table P.')] ==
+            [f'Table P.{i}' for i in range(1,19)], 'Supplement P sheet list changed')
     label = date.fromisoformat(key).strftime('%d %B %Y')
     tables, alerts, suppressed = {}, [], {}
     for i, spec in SCHEMA.items():
@@ -122,9 +124,11 @@ def extract(key, meta):
         headers = [str(v).strip() for v in headers]
         if i == '3':
             q = meta['quarter']
-            if headers != ['State/Territory', f'Providers of SDA supports active in quarter {q[1]}, {q[3:]}'] or not title.endswith(label):
+            if key == '2026-09-30' and title == spec['title'] + ' in quarter 4, 2025-26' and headers == ['State/Territory', 'Providers']:
                 alerts.append(f'P.3 date/header mismatch: {title}, {headers}')
                 continue
+            if headers != ['State/Territory', f'Providers of SDA supports active in quarter {q[1]}, {q[3:]}'] or not title.endswith(label):
+                raise ValueError(f'P.3 date/header mismatch: {title}, {headers}')
         else:
             require(headers == spec['columns'], f'{name} header {headers}')
         require(title.strip() == spec['title'] + ' as at ' + label, title)

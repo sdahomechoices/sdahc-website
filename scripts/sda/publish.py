@@ -57,6 +57,10 @@ def generate(series):
         report += ['', f"### {x['quarter']} compared with {prev['quarter']}",'']
         for s in STATES + ['AU']:
             report.append(f"- {s}: " + ', '.join(f"{k} {old[s][k]} to {new[s][k] if new[s][k] is not None else 'unavailable'}" for k in ('d','p','eligibleUnused','f','r')))
+        if new['ACT']['d'] < new['NT']['d']:
+            report.append('- /research/sda-market-nt/ calls NT the smallest market. P.4 shows fewer dwellings in ACT.')
+        if new['VIC']['p'] > new['NSW']['p']:
+            report.append('- /research/sda-market-nsw/ claims the most active participants. P.9 shows more in use in VIC. Confirm which participant measure the claim refers to.')
         for metric in ('d','p','r'):
             if all(new[s][metric] is not None for s in STATES):
                 winner = max(STATES,key=lambda s:new[s][metric])
