@@ -39,3 +39,17 @@ jobs:
         run: npm run check:privacy
       - name: Catalogue order in the build output
         run: npm run check:order
+      - name: Verify published SDA data in HTML, JSON-LD and llms.txt
+        run: python scripts/sda/check_build.py
+  sda-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/sda/requirements.txt
+      - run: python -m unittest discover scripts/sda
+      - run: python scripts/sda/replay.py

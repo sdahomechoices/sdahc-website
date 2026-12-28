@@ -1,0 +1,93 @@
+name: SDA quarterly data
+on:
+  schedule:
+    - cron: '17 22 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        type: boolean
+        default: true
+        description: Check without archiving, opening a PR or emailing
+permissions:
+  contents: read
+concurrency:
+  group: sda-quarterly
+  cancel-in-progress: false
+jobs:
+  quarterly:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/sda/requirements.txt
+      - id: ingest
+        name: Reconcile all quarters before proposing publication
+        run: |
+          python scripts/sda/update.py
+          git add data/sda src/data public/llms.txt
+          if ! git diff --cached --quiet; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Private original archive
+        if: always() && !inputs.dry_run && hashFiles('data/sda/raw/*.xlsx') != ''
+        env:
+          SDA_ARCHIVE_SAS: ${{ secrets.SDA_ARCHIVE_SAS }}
+        run: python scripts/sda/ops.py archive
+      - name: Run log
+        if: always()
+        run: |
+          echo "Run $GITHUB_RUN_ID, ingestion ${{ steps.ingest.outcome }}, changed ${{ steps.ingest.outputs.changed || 'false' }}" >> "$GITHUB_STEP_SUMMARY"
+          if test -f data/sda/review.md; then cat data/sda/review.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - if: steps.ingest.outputs.changed == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - if: steps.ingest.outputs.changed == 'true'
+        env:
+          LISTINGS_MEDIA_BASE_URL: ${{ vars.LISTINGS_MEDIA_BASE_URL }}
+        run: |
+          python -m unittest discover scripts/sda
+          npm ci
+          npm run build
+          python scripts/sda/check_build.py
+          npm run test:reports -- --dist dist/client
+      - id: app
+        if: steps.ingest.outputs.changed == 'true' && !inputs.dry_run
+        uses: actions/create-github-app-token@1b10c78c7865c340bc4f6099eb2f838309f1e8c3
+        with:
+          app-id: ${{ secrets.SDA_APP_ID }}
+          private-key: ${{ secrets.SDA_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Propose changes on a separate branch
+        if: steps.app.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          branch="automation/sda-$(python -c "import json; print(json.load(open('src/data/sda-history.json'))[-1]['date'])")"
+          if test -n "$(gh pr list --head "$branch" --json number --jq '.[].number')"; then
+            echo "PR already open" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh auth setup-git
+          git config user.name 'SDA data automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh verified SDA data"
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --head "$branch" --base main --title "Quarterly SDA update $branch" --body-file data/sda/review.md
+      - name: Email results
+        if: always() && !inputs.dry_run && (failure() || steps.ingest.outputs.changed == 'true')
+        env:
+          RESULT: ${{ job.status }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          SDA_FROM: ${{ secrets.SDA_FROM }}
+          SDA_TO: ${{ secrets.SDA_TO }}
+        run: python scripts/sda/ops.py notify
