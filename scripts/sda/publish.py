@@ -68,6 +68,11 @@ def generate(series):
                '', 'Public cutoff: ' + latest['date']]
     (ROOT/'review.md').write_text('\n'.join(report)+'\n')
     history = [summary(x) for x in approved]
+    dates = SITE / "page-dates.json"
+    content = dates.read_text()
+    for route in ["/", "/sda-statistics/", "/research/national-snapshot/"] + [f"/research/sda-market-{s.lower()}/" for s in STATES]:
+        content = re.sub(f'"{route}": "[0-9-]+"', lambda m: max(m[0], f'"{route}": "{latest["downloaded"][:10]}"'), content)
+    dates.write_text(content)
     write(SITE/'sda-history.json', history)
     states = json.loads((SITE/'sda-states.json').read_text())
     for state,item in states.items():

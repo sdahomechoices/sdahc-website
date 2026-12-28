@@ -1,11 +1,65 @@
 {
-  "NSW": { "name": "New South Wales", "d": 3387, "p": 5137, "r": 202, "f": 176635565 },
-  "VIC": { "name": "Victoria", "d": 4013, "p": 5489, "r": 187, "f": 185262817 },
-  "QLD": { "name": "Queensland", "d": 2875, "p": 2765, "r": 110, "f": 152308466 },
-  "SA": { "name": "South Australia", "d": 1802, "p": 1614, "r": 80, "f": 59998855 },
-  "WA": { "name": "Western Australia", "d": 1178, "p": 803, "r": 73, "f": 56211795 },
-  "TAS": { "name": "Tasmania", "d": 176, "p": 130, "r": 17, "f": 7866330 },
-  "NT": { "name": "Northern Territory", "d": 137, "p": 113, "r": 14, "f": 7515680 },
-  "ACT": { "name": "Australian Capital Territory", "d": 211, "p": 212, "r": 12, "f": 7562260 },
-  "NATIONAL": { "name": "Australia", "d": 13779, "p": 16263, "r": 563, "f": 653361769 }
+  "NSW": {
+    "name": "New South Wales",
+    "d": 3387,
+    "p": 5137,
+    "r": 202,
+    "f": 176635565
+  },
+  "VIC": {
+    "name": "Victoria",
+    "d": 4013,
+    "p": 5489,
+    "r": 187,
+    "f": 185262817
+  },
+  "QLD": {
+    "name": "Queensland",
+    "d": 2875,
+    "p": 2765,
+    "r": 110,
+    "f": 152308466
+  },
+  "SA": {
+    "name": "South Australia",
+    "d": 1802,
+    "p": 1614,
+    "r": 80,
+    "f": 59998855
+  },
+  "WA": {
+    "name": "Western Australia",
+    "d": 1178,
+    "p": 803,
+    "r": 73,
+    "f": 56211795
+  },
+  "TAS": {
+    "name": "Tasmania",
+    "d": 176,
+    "p": 130,
+    "r": 17,
+    "f": 7866330
+  },
+  "NT": {
+    "name": "Northern Territory",
+    "d": 137,
+    "p": 113,
+    "r": 14,
+    "f": 7515680
+  },
+  "ACT": {
+    "name": "Australian Capital Territory",
+    "d": 211,
+    "p": 212,
+    "r": null,
+    "f": 7562260
+  },
+  "NATIONAL": {
+    "name": "Australia",
+    "d": 13779,
+    "p": 16263,
+    "r": 563,
+    "f": 653361769
+  }
 }

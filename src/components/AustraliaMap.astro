@@ -1,6 +1,7 @@
 ---
 import DATA from '../data/sda-states.json';
 
+import { current } from '../data/market';
 interface Props { state?: string; }
 const { state = 'AU' } = Astro.props;
 
@@ -21,8 +22,9 @@ const goHref = isAU ? '/research/' : `/research/sda-market-${state.toLowerCase()
   <aside class="panel" aria-live="polite"><p class="kick" id="p-kick">{kick}</p><h3 id="p-name">{init.name}</h3>
    <div class="pstat"><span class="num" id="n-d">{fmt(init.d)}</span><span class="lab">Enrolled dwellings</span></div>
    <div class="pstat"><span class="num" id="n-p">{fmt(init.p)}</span><span class="lab">Participants in SDA</span></div>
-   <div class="pstat"><span class="num" id="n-r">{fmt(init.r)}</span><span class="lab">Active providers</span></div>
+   <div class="pstat"><span class="num" id="n-r">{init.r == null ? 'Unavailable' : fmt(init.r)}</span><span class="lab">Active providers</span></div>
    <div class="pstat"><span class="num" id="n-f">{fmtM(init.f)}</span><span class="lab">SDA funding committed</span></div>
+   <a href={current.url}>NDIA Supplement P, {current.label}</a>
    <a class="go" id="p-go" href={goHref}>{goText}</a></aside>
 </div>
 <style>
@@ -63,7 +65,7 @@ function fmt(x){return x.toLocaleString('en-AU')}
 function fmtM(x){return '$'+(x/1000000).toFixed(1)+'M'}
 const initialState=document.querySelector('.mapgrid').dataset.initialState||'AU';
 let locked=initialState,raf;
-function nums(o,an){const tg={d:o.d,p:o.p,r:o.r};if(!an||reduce){for(const k in tg)el[k].textContent=fmt(tg[k]);el.f.textContent=fmtM(o.f);return;}
+function nums(o,an){el.r.textContent=o.r==null?'Unavailable':fmt(o.r);const tg={d:o.d,p:o.p};if(!an||reduce){for(const k in tg)el[k].textContent=fmt(tg[k]);el.f.textContent=fmtM(o.f);return;}
  cancelAnimationFrame(raf);const t0=performance.now();(function tk(n){const k=clamp((n-t0)/520,0,1),z=1-Math.pow(1-k,3);
   for(const q in tg)el[q].textContent=fmt(Math.round(tg[q]*z));if(k<1)raf=requestAnimationFrame(tk);else el.f.textContent=fmtM(o.f);})(t0);}
 function paint(s){document.querySelectorAll('.st').forEach(x=>x.classList.toggle('sel',x.dataset.s===s));

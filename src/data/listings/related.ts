@@ -1,3 +1,4 @@
+import { current } from '../market';
 import statesData from '../sda-states.json';
 import type { PublicListing } from './schema';
 import { listingStates } from './portfolio';
@@ -13,8 +14,8 @@ import { listingStates } from './portfolio';
 */
 
 /** The statistics source and as-at date the figures in sda-states.json carry (see /sda-statistics/). The test suite checks this against that page. */
-export const MARKET_FIGURES_AS_AT = '31 March 2026';
-export const MARKET_FIGURES_SOURCE = 'NDIA, Q3 2025-26; analysis: SDAHC Research';
+export const MARKET_FIGURES_AS_AT = current.label;
+export const MARKET_FIGURES_SOURCE = `NDIA, ${current.quarter}; analysis: SDAHC Research`;
 
 /** Other published properties worth showing: same state or the same design category. Available and Under offer only. At most `max`, best match first. */
 export const relatedListings = (listing: PublicListing, all: PublicListing[], max = 3): PublicListing[] => {
