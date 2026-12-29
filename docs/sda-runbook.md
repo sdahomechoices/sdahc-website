@@ -44,3 +44,11 @@ El cambio de junio y septiembre se autorizó por hash en reviews.json a la esper
 2. Cuando llegue un nuevo PR, revisá data/sda/review.md, la vista previa y los checks. Aceptá solo excepciones justificadas en reviews.json. El merge publica la web por Vercel.
 3. Después de comprobar la fecha pública, abrí data/sda/linkedin/AAAA-MM-DD. Para cada tema copiá el archivo .txt, adjuntá su PNG y usá el archivo -alt.txt como texto alternativo. Seleccioná la página correcta en LinkedIn y publicá o programá. La creación de borradores es por plantilla, sin credenciales de LinkedIn.
 4. Para regenerar una campaña corregida, mové su carpeta anterior fuera de data/sda/linkedin y ejecutá python scripts/sda/social.py con las fuentes DejaVu Sans instaladas. Los paquetes ya generados se conservan entre corridas.
+
+## Dónde revisar
+
+En GitHub, abrí Actions > SDA quarterly data > la última ejecución > Summary. La sección Configuration indica si cada secreto está presente. Un valor true confirma presencia, pero no prueba permisos, caducidad ni entrega. El diagnóstico también funciona en dry_run. No imprime valores de secretos.
+
+El email de una nueva propuesta incluye un enlace al PR. Revisá el resumen, Files changed y la vista previa de Vercel. El botón Squash and merge en GitHub autoriza la publicación web. Una alerta de fallo enlaza a la ejecución para investigar. Si el servicio de correo no está disponible, consultá Actions directamente.
+
+Guardá como favorito [LinkedIn](https://github.com/sdahomechoices/sdahc-website/tree/main/data/sda/linkedin). La galería se actualiza con cada merge. El repositorio es público. No incluyas material confidencial.

@@ -31,8 +31,14 @@ def archive():
 
 def notify():
     url = f"{env['GITHUB_SERVER_URL']}/{env['GITHUB_REPOSITORY']}/actions/runs/{env['GITHUB_RUN_ID']}"
+    repo = f"{env['GITHUB_SERVER_URL']}/{env['GITHUB_REPOSITORY']}"
+    pr = env.get('REVIEW_URL')
+    message = 'Review the run log: '+url
+    if pr:
+        message = ('Open the pull request: '+pr+'\nCheck the figures and Vercel preview before merging.\n'
+                   'LinkedIn drafts after merge: '+repo+'/tree/main/data/sda/linkedin\n\n'+message)
     data = {'from': env['SDA_FROM'], 'to':[env['SDA_TO']],
-            'subject':'SDA quarterly data: '+env['RESULT'], 'text':'Review the GitHub Actions run: '+url}
+            'subject':'SDA quarterly data: '+env['RESULT'], 'text':message}
     req = Request('https://api.resend.com/emails',data=json.dumps(data).encode(),
                   headers={'Authorization':'Bearer '+env['RESEND_API_KEY'],'Content-Type':'application/json'})
     with urlopen(req,timeout=30):
