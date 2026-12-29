@@ -56,14 +56,12 @@ class TestSda(unittest.TestCase):
 
     def test_campaigns(self):
         from pathlib import Path
-        from PIL import Image
         for item in json.loads(Path('src/data/sda-history.json').read_text())[1:]:
-            folder=ROOT/'linkedin'/item['date']
+            folder = ROOT/'linkedin'/item['date']
             for slug in ('01-stock','02-design'):
-                with Image.open(folder/(slug+'.png')) as image:
-                    self.assertEqual(image.size,(1080,1350))
-                    image.verify()
-                post=(folder/(slug+'.txt')).read_text()
-                self.assertIn(item['url'],post)
-                self.assertIn(format(item['states']['AU']['d'],','),post)
-                self.assertIn(item['label'],(folder/(slug+'-alt.txt')).read_text())
+                post = (folder/(slug+'.txt')).read_text()
+                self.assertIn(item['url'], post)
+                self.assertIn(format(item['states']['AU']['d'], ','), post)
+                self.assertIn(item['label'], post)
+                self.assertIn('📊', post)
+                self.assertNotRegex(post.lower(), r'chart|image|graphic')

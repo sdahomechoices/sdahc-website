@@ -1,13 +1,12 @@
-🏠 Australia had 302 more enrolled SDA dwellings at 30 September 2026 compared with 30 June 2026.
+🏠 Australia had 14,537 enrolled SDA dwellings at 30 September 2026, 302 more than at 30 June 2026.
 
-📊 The national total moved from 14,235 to 14,537 (+2.1%). That change measures the net movement in enrolled stock. The figures don’t tell us how many homes were vacant or available to move into.
+📊 That’s a quarterly change of +2.1% from 14,235 dwellings.
 
-The chart shows the breakdown across all eight states and territories.
+🔎 What does this tell us about availability? The NDIA counts enrolled dwellings. To understand what’s available to move into, we’d also need local vacancy data.
 
-Source: NDIA Supplement P, Table P.4, 30 September 2026
-https://dataresearch.ndis.gov.au/media/4627/download?attachment
-Comparison: 30 June 2026
-https://dataresearch.ndis.gov.au/media/4570/download?attachment
+📌 NDIA Supplement P, Table P.4
+30 September 2026  https://dataresearch.ndis.gov.au/media/4627/download?attachment
+30 June 2026  https://dataresearch.ndis.gov.au/media/4570/download?attachment
 
 SDA Home Choices Research
 https://sdahomechoices.com.au/sda-statistics/
