@@ -7,10 +7,9 @@ on:
       dry_run:
         type: boolean
         default: true
-        description: Check without archiving, opening a PR or emailing
+        description: Check without opening a PR or emailing
 permissions:
   contents: read
-  id-token: write
 concurrency:
   group: sda-quarterly
   cancel-in-progress: false
@@ -32,18 +31,15 @@ jobs:
         env:
           HAS_APP_ID: ${{ secrets.SDA_APP_ID != '' }}
           HAS_APP_KEY: ${{ secrets.SDA_APP_PRIVATE_KEY != '' }}
-          HAS_ARCHIVE: ${{ secrets.SDA_SHAREPOINT != '' }}
           HAS_EMAIL: ${{ secrets.RESEND_API_KEY_2 != '' }}
           HAS_FROM: ${{ secrets.SDA_FROM != '' }}
           HAS_TO: ${{ secrets.SDA_TO != '' }}
         run: |
-          echo "archive=$HAS_ARCHIVE" >> "$GITHUB_OUTPUT"
           echo "app=$HAS_APP_ID-$HAS_APP_KEY" >> "$GITHUB_OUTPUT"
           {
             echo '### Configuration (presence only)'
             echo "- SDA_APP_ID present: $HAS_APP_ID"
             echo "- SDA_APP_PRIVATE_KEY present: $HAS_APP_KEY"
-            echo "- SDA_SHAREPOINT present: $HAS_ARCHIVE"
             echo "- RESEND_API_KEY_2 present: $HAS_EMAIL"
             echo "- SDA_FROM present: $HAS_FROM"
             echo "- SDA_TO present: $HAS_TO"
@@ -62,26 +58,12 @@ jobs:
       - id: ingest
         name: Reconcile all quarters before proposing publication
         run: |
+          cp data/sda/manifest.json "$RUNNER_TEMP/sda-before.json"
           python scripts/sda/update.py
           git add data/sda src/data/sda-*.json src/data/page-dates.json public/llms.txt
           if ! git diff --cached --quiet; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Verify existing SharePoint originals during manual diagnostics
-        if: inputs.dry_run && steps.config.outputs.archive == 'true' && steps.ingest.outputs.changed != 'true'
-        env:
-          SDA_SHAREPOINT: ${{ secrets.SDA_SHAREPOINT }}
-        run: python scripts/sda/ops.py verify
-      - name: Private SharePoint archive
-        if: always() && !inputs.dry_run && hashFiles('data/sda/raw/*.xlsx') != ''
-        env:
-          SDA_SHAREPOINT: ${{ secrets.SDA_SHAREPOINT }}
-        run: |
-          if [[ -z "$SDA_SHAREPOINT" && "${{ steps.ingest.outputs.changed }}" == "false" ]]; then
-            echo "::warning::SharePoint is not configured. New quarters cannot be released."
-            exit 0
-          fi
-          python scripts/sda/ops.py archive
       - name: Run log
         if: always()
         run: |
@@ -126,13 +108,16 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh verified SDA data"
           git push origin "HEAD:refs/heads/$branch"
-          pr=$(gh pr create --head "$branch" --base main --title "Quarterly SDA update $branch" --body-file data/sda/review.md)
+          cp data/sda/review.md "$RUNNER_TEMP/review.md"
+          printf '\n## Before merging\n- [ ] Ask ChatGPT to archive the original Supplement P and verify its SHA-256.\n- [ ] Review the source tables, editorial alerts and Vercel preview.\n' >> "$RUNNER_TEMP/review.md"
+          pr=$(gh pr create --head "$branch" --base main --title "Quarterly SDA update $branch" --body-file "$RUNNER_TEMP/review.md")
           echo "url=$pr" >> "$GITHUB_OUTPUT"
           echo "[Review proposed changes]($pr)" >> "$GITHUB_STEP_SUMMARY"
       - name: Email results
         if: always() && !inputs.dry_run && (failure() || steps.proposal.outputs.url != '')
         env:
           REVIEW_URL: ${{ steps.proposal.outputs.url }}
+          PREVIOUS_MANIFEST: ${{ runner.temp }}/sda-before.json
           RESULT: ${{ job.status }}
           RESEND_API_KEY_2: ${{ secrets.RESEND_API_KEY_2 }}
           SDA_FROM: ${{ secrets.SDA_FROM }}

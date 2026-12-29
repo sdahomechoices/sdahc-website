@@ -2,10 +2,10 @@ import hashlib
 import json
 import unittest
 from io import BytesIO
-from unittest.mock import Mock, patch
+from unittest.mock import patch
 from zipfile import ZipFile
 
-from archive import Library, packages
+from archive import packages
 
 
 class ArchiveTests(unittest.TestCase):
@@ -20,26 +20,20 @@ class ArchiveTests(unittest.TestCase):
             self.assertEqual(z.read('example.xlsx'),data)
             self.assertEqual(z.read('example.json'),meta)
 
-    def setUp(self):
-        self.lib = Library.__new__(Library)
-        self.lib.graph = Mock()
-        self.lib.find = Mock(return_value=None)
-        self.existing = {'file':{}, '@microsoft.graph.downloadUrl':'https://example.org/original'}
-
-    def test_dry_run_does_not_write(self):
-        with self.assertRaises(ValueError):
-            self.lib.save('folder','test.zip',b'bytes',True)
-        self.lib.graph.assert_not_called()
-
-    def test_never_overwrite(self):
-        self.lib.find.return_value = self.existing
-        with patch('urllib.request.urlopen', return_value=BytesIO(b'changed')):
-            with self.assertRaises(ValueError):
-                self.lib.save('folder','test.zip',b'original',False)
-        self.lib.graph.assert_not_called()
-
-    def test_upload_then_verify(self):
-        self.lib.find.side_effect = [None, self.existing]
-        with patch('urllib.request.urlopen', return_value=BytesIO(b'original')):
-            self.lib.save('folder','test.zip',b'original',False)
-        self.assertIn('conflictBehavior=fail',self.lib.graph.call_args.args[0])
+    def test_notice(self):
+        from ops import changes, notice
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        with TemporaryDirectory() as temp:
+            before = Path(temp)/'before.json'
+            series = json.loads(Path('data/sda/manifest.json').read_text())
+            latest = series.pop(max(series))
+            before.write_text(json.dumps(series))
+            items = changes(before)
+            for pr in ('https://example.org/pull/1', None):
+                message = notice('repo','run',pr,items)
+                self.assertIn(latest['sha256'],message)
+                self.assertIn(latest['url'],message)
+                self.assertIn('SharePoint',message)
+                self.assertIn(pr or 'blocked',message)
+        self.assertNotIn('SharePoint',notice('repo','run',None,[]))

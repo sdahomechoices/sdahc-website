@@ -21,7 +21,6 @@ Después de aprobar y fusionar el PR, ejecutá SDA quarterly data en Actions con
 Configurá en GitHub Actions Secrets antes de activar la corrida real:
 
 * SDA_APP_ID y SDA_APP_PRIVATE_KEY de una GitHub App limitada a este repo con Contents y Pull requests en escritura. Su token temporal permite disparar CI sin aprobar ni fusionar.
-* SDA_SHAREPOINT con un objeto JSON con las claves tenant, client, drive y folder. Son los identificadores de Entra, de la aplicación, de la biblioteca y de la carpeta Supplement P. No incluyas claves privadas, contraseñas ni tokens. La identidad federada de GitHub para main requiere Files.SelectedOperations.Selected y una autorización write sobre esa carpeta. Revalidá el subject con el endpoint actions/oidc/customization/sub del repo si cambia la configuración de GitHub.
 * RESEND_API_KEY_2, SDA_FROM de un dominio verificado y SDA_TO del destinatario. Revisá también las notificaciones de fallos de Actions por si falla el correo.
 
 ## Si se detiene
@@ -29,7 +28,7 @@ Configurá en GitHub Actions Secrets antes de activar la corrida real:
 * Salida 2 significa revisión pendiente. Mirá data/sda/review.md y los originales del manifiesto. Confirmá fechas, unidades, notas y celdas. Revisá también conclusiones y referencias históricas del informe 2026. No uses el total de P.9 como prueba de financiación. No asignes proveedores a septiembre desde P.3 con fecha incompatible.
 * Para aceptar una variación confirmada, en una rama agregá en data/sda/reviews.json una clave con el SHA-256 completo cuyo valor sea un objeto con alerts (lista exacta del histórico) y reason (justificación documentada). Reprocesá y revisá el diff mediante PR. Las alertas aceptadas siguen visibles. Aceptar la alerta de P.3 deja proveedores sin dato. Las validaciones estructurales y de sumas no admiten excepciones en reviews.json.
 * Salida 1 indica error. Verificá primero la página de suplementos, el formato y el índice de hojas. Si cambió la estructura, versioná el mapeo y agregá una prueba antes de procesar. Ante una revisión de NDIA conservá el original anterior, registrá el manifiesto histórico y verificá la nueva versión en una rama antes de reemplazar el registro activo. Volvé a comparar los trimestres posteriores.
-* Si falla el archivo privado, el envío o la creación del PR, verificá permisos, expiración y los logs de Actions. No copies secretos en los logs. Un PR abierto para el mismo corte evita duplicados. Cerrado sin fusionar, revisá la rama remota antes de reintentar.
+* Si falla el envío o la creación del PR, verificá permisos, expiración y los logs de Actions. No copies secretos en los logs. Un PR abierto para el mismo corte evita duplicados. Cerrado sin fusionar, revisá la rama remota antes de reintentar.
 * Ante un fallo posterior al despliegue, revertí el PR por otro PR y comprobá la vista previa. Tras publicar, aplicá el procedimiento IndexNow del repo.
 
 ## Alcance
@@ -55,9 +54,11 @@ Guardá como favorito [LinkedIn](https://github.com/sdahomechoices/sdahc-website
 
 Para el envío trimestral usá únicamente RESEND_API_KEY_2. Conservá la clave de la web por separado. Cuando ambos secretos de la app estén disponibles, el diagnóstico manual con dry_run solicita un token temporal limitado al repositorio para comprobar la instalación y los permisos. No crea PR ni envía correo. Si falta alguno, esa prueba se omite. Comprobá tanto Configuration como el resultado del paso Authenticate GitHub App.
 
+## Archivo asistido de Supplement P
 
-## SharePoint
+GitHub no se conecta a Microsoft 365. Cuando llegue el aviso, abrí una conversación con ChatGPT con acceso a SharePoint. Pegá el enlace del PR o de la ejecución y pedí que archive el trimestre, verifique el SHA-256 y devuelva el enlace. El correo por sí solo no inicia ese trabajo.
 
-La carpeta de cada trimestre contiene un ZIP original, el registro JSON y una copia de consulta XLSX. SharePoint puede modificar metadatos de Office. Para reproducir el hash extraé el XLSX del ZIP y compará su SHA-256 con el registro. No sobrescribas archivos. La corrida verifica el ZIP y el JSON descargándolos de nuevo y bloquea la propuesta si difieren. Un hash nuevo crea otra versión con nombre distinto.
-
-El diagnóstico manual con dry_run verifica el archivo existente sin escribir cuando hay configuración y no hay novedades. Si faltan permisos, comprobá la credencial federada de main, el consentimiento de la aplicación y la asignación de carpeta. En una corrida sin novedades y sin configuración se muestra una advertencia. Un trimestre nuevo requiere el archivo verificado antes de abrir el PR.
+1. Compará el archivo de la NDIA con el hash del aviso y el manifiesto del PR. Si la NDIA cambió los bytes, detené la revisión y conservá las dos versiones por separado. La descarga temporal del runner no queda disponible tras la corrida.
+2. Con los XLSX verificados en data/sda/raw, ejecutá desde la raíz python scripts/sda/archive.py /tmp/sda-archive. Subí únicamente el trimestre pendiente a la biblioteca interna. No publiques XLSX, credenciales ni enlaces internos en GitHub.
+3. La carpeta debe contener el ZIP original, el registro JSON y una copia de consulta XLSX. Descargá el ZIP desde SharePoint, extraé el XLSX y comprobá su SHA-256 frente al manifiesto. La copia suelta puede cambiar al abrirla con Office.
+4. Dejá constancia de la verificación en el registro interno. La confirmación antes del merge es humana. Un fallo de validación bloquea la publicación aunque el archivo ya esté guardado.
