@@ -152,5 +152,313 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-06-30",
+    "label": "30 June 2026",
+    "quarter": "Q4 2025-26",
+    "url": "https://dataresearch.ndis.gov.au/media/4570/download?attachment",
+    "paid": null,
+    "paidStatus": "not_reported",
+    "states": {
+      "ACT": {
+        "d": 213,
+        "p": 214,
+        "f": 7784127,
+        "r": 9,
+        "eligibleUnused": 140,
+        "pipeline": 65,
+        "designs": {
+          "Basic": 31,
+          "Improved Liveability": 59,
+          "High Physical Support": 97,
+          "Robust": 17,
+          "Fully Accessible": 8,
+          "Multi-Design Category": 1
+        }
+      },
+      "NSW": {
+        "d": 3395,
+        "p": 5205,
+        "f": 182161014,
+        "r": 211,
+        "eligibleUnused": 2897,
+        "pipeline": 1397,
+        "designs": {
+          "Basic": 987,
+          "Improved Liveability": 525,
+          "High Physical Support": 1367,
+          "Robust": 257,
+          "Fully Accessible": 241,
+          "Multi-Design Category": 18
+        }
+      },
+      "NT": {
+        "d": 149,
+        "p": 120,
+        "f": 7962837,
+        "r": 15,
+        "eligibleUnused": 195,
+        "pipeline": 119,
+        "designs": {
+          "Basic": 5,
+          "Improved Liveability": 6,
+          "High Physical Support": 89,
+          "Robust": 26,
+          "Fully Accessible": 17,
+          "Multi-Design Category": 6
+        }
+      },
+      "QLD": {
+        "d": 2978,
+        "p": 2856,
+        "f": 159603760,
+        "r": 119,
+        "eligibleUnused": 1710,
+        "pipeline": 1034,
+        "designs": {
+          "Basic": 111,
+          "Improved Liveability": 327,
+          "High Physical Support": 1856,
+          "Robust": 433,
+          "Fully Accessible": 242,
+          "Multi-Design Category": 9
+        }
+      },
+      "SA": {
+        "d": 1873,
+        "p": 1669,
+        "f": 65164840,
+        "r": 90,
+        "eligibleUnused": 888,
+        "pipeline": 879,
+        "designs": {
+          "Basic": 446,
+          "Improved Liveability": 388,
+          "High Physical Support": 694,
+          "Robust": 169,
+          "Fully Accessible": 170,
+          "Multi-Design Category": 6
+        }
+      },
+      "TAS": {
+        "d": 183,
+        "p": 147,
+        "f": 8618554,
+        "r": 17,
+        "eligibleUnused": 369,
+        "pipeline": 149,
+        "designs": {
+          "Basic": 4,
+          "Improved Liveability": 34,
+          "High Physical Support": 95,
+          "Robust": 22,
+          "Fully Accessible": 25,
+          "Multi-Design Category": 3
+        }
+      },
+      "VIC": {
+        "d": 4190,
+        "p": 5576,
+        "f": 193208886,
+        "r": 197,
+        "eligibleUnused": 1791,
+        "pipeline": 2249,
+        "designs": {
+          "Basic": 276,
+          "Improved Liveability": 657,
+          "High Physical Support": 1961,
+          "Robust": 863,
+          "Fully Accessible": 422,
+          "Multi-Design Category": 11
+        }
+      },
+      "WA": {
+        "d": 1254,
+        "p": 857,
+        "f": 59322706,
+        "r": 72,
+        "eligibleUnused": 1024,
+        "pipeline": 657,
+        "designs": {
+          "Basic": 2,
+          "Improved Liveability": 70,
+          "High Physical Support": 1014,
+          "Robust": 51,
+          "Fully Accessible": 106,
+          "Multi-Design Category": 11
+        }
+      },
+      "AU": {
+        "d": 14235,
+        "p": 16644,
+        "f": 683826723,
+        "r": 585,
+        "eligibleUnused": 9014,
+        "pipeline": 6549,
+        "designs": {
+          "Basic": 1862,
+          "Improved Liveability": 2066,
+          "High Physical Support": 7173,
+          "Robust": 1838,
+          "Fully Accessible": 1231,
+          "Multi-Design Category": 65
+        }
+      }
+    }
+  },
+  {
+    "date": "2026-09-30",
+    "label": "30 September 2026",
+    "quarter": "Q1 2026-27",
+    "url": "https://dataresearch.ndis.gov.au/media/4627/download?attachment",
+    "paid": null,
+    "paidStatus": "not_reported",
+    "states": {
+      "ACT": {
+        "d": 103,
+        "p": 146,
+        "f": 8110954,
+        "r": null,
+        "eligibleUnused": 205,
+        "pipeline": 55,
+        "designs": {
+          "Basic": 3,
+          "Improved Liveability": 2,
+          "High Physical Support": 90,
+          "Robust": 5,
+          "Fully Accessible": 2,
+          "Multi-Design Category": 1
+        }
+      },
+      "NSW": {
+        "d": 3498,
+        "p": 5267,
+        "f": 192467090,
+        "r": null,
+        "eligibleUnused": 2789,
+        "pipeline": 1258,
+        "designs": {
+          "Basic": 954,
+          "Improved Liveability": 541,
+          "High Physical Support": 1470,
+          "Robust": 275,
+          "Fully Accessible": 239,
+          "Multi-Design Category": 19
+        }
+      },
+      "NT": {
+        "d": 134,
+        "p": 130,
+        "f": 8789662,
+        "r": null,
+        "eligibleUnused": 182,
+        "pipeline": 110,
+        "designs": {
+          "Basic": 5,
+          "Improved Liveability": 4,
+          "High Physical Support": 82,
+          "Robust": 20,
+          "Fully Accessible": 17,
+          "Multi-Design Category": 6
+        }
+      },
+      "QLD": {
+        "d": 2974,
+        "p": 2938,
+        "f": 169754478,
+        "r": null,
+        "eligibleUnused": 1636,
+        "pipeline": 779,
+        "designs": {
+          "Basic": 95,
+          "Improved Liveability": 313,
+          "High Physical Support": 1887,
+          "Robust": 439,
+          "Fully Accessible": 231,
+          "Multi-Design Category": 9
+        }
+      },
+      "SA": {
+        "d": 1935,
+        "p": 1704,
+        "f": 71141538,
+        "r": null,
+        "eligibleUnused": 838,
+        "pipeline": 712,
+        "designs": {
+          "Basic": 442,
+          "Improved Liveability": 389,
+          "High Physical Support": 743,
+          "Robust": 176,
+          "Fully Accessible": 178,
+          "Multi-Design Category": 7
+        }
+      },
+      "TAS": {
+        "d": 186,
+        "p": 159,
+        "f": 9256620,
+        "r": null,
+        "eligibleUnused": 356,
+        "pipeline": 132,
+        "designs": {
+          "Basic": 4,
+          "Improved Liveability": 34,
+          "High Physical Support": 98,
+          "Robust": 22,
+          "Fully Accessible": 25,
+          "Multi-Design Category": 3
+        }
+      },
+      "VIC": {
+        "d": 4372,
+        "p": 5648,
+        "f": 206349611,
+        "r": null,
+        "eligibleUnused": 1705,
+        "pipeline": 1802,
+        "designs": {
+          "Basic": 271,
+          "Improved Liveability": 670,
+          "High Physical Support": 2076,
+          "Robust": 912,
+          "Fully Accessible": 431,
+          "Multi-Design Category": 12
+        }
+      },
+      "WA": {
+        "d": 1335,
+        "p": 904,
+        "f": 64288442,
+        "r": null,
+        "eligibleUnused": 977,
+        "pipeline": 526,
+        "designs": {
+          "Basic": 2,
+          "Improved Liveability": 73,
+          "High Physical Support": 1077,
+          "Robust": 62,
+          "Fully Accessible": 110,
+          "Multi-Design Category": 11
+        }
+      },
+      "AU": {
+        "d": 14537,
+        "p": 16896,
+        "f": 730158395,
+        "r": null,
+        "eligibleUnused": 8688,
+        "pipeline": 5374,
+        "designs": {
+          "Basic": 1776,
+          "Improved Liveability": 2026,
+          "High Physical Support": 7523,
+          "Robust": 1911,
+          "Fully Accessible": 1233,
+          "Multi-Design Category": 68
+        }
+      }
+    }
   }
 ]

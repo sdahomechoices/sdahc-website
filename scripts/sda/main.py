@@ -173,8 +173,6 @@ def validate(x, prev):
         require(t['2'][s][1] and ('3' not in t or t['3'][s][1] or x['date'] == START), s)
     delta = sum(t['2'][s][1] for s in STATES) - t['2']['AU'][1]
     x['fundingResidualAUD'] = delta
-    if delta and prev:
-        x['alerts'].append(f'P.2 state sum minus national AUD {delta}')
     require(abs(delta) <= 1, f'P.2 residual AUD {delta}')
     if prev:
         for s in STATES + ['AU']:

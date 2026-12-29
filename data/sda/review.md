@@ -6,9 +6,8 @@ Date | Dwellings | SDA in use | Eligible, unused | Committed AUD | State sum min
 [2026-06-30](https://dataresearch.ndis.gov.au/media/4570/download?attachment) | 14235 | 16644 | 9014 | 683826723 | 1
 [2026-09-30](https://dataresearch.ndis.gov.au/media/4627/download?attachment) | 14537 | 16896 | 8688 | 730158395 | 0
 
-### Review before publication
+### Recorded deviations (see reviews.json for accepted observations)
 
-- 2026-06-30 P.2 state sum minus national AUD 1
 - 2026-06-30 WA P.5 Robust 39 -> 51
 - 2026-09-30 P.3 date/header mismatch: Table P.3 Active providers of SDA supports by State/Territory in quarter 4, 2025-26, ['State/Territory', 'Providers']
 - 2026-09-30 ACT P.4 Total 213 -> 103
@@ -60,4 +59,4 @@ Date | Dwellings | SDA in use | Eligible, unused | Committed AUD | State sum min
 
 d = enrolled dwellings, p = SDA in use, f = annualised commitments (AUD), r = active providers.
 
-Public cutoff: 2026-03-31
+Public cutoff: 2026-09-30

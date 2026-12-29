@@ -43,7 +43,7 @@ def generate(series):
         for g,r in x['tables']['4'].items():
             rows.append([x['date'],g,r[-1],x['url'],f'Table P.4!F{r[0]}'])
     pd.DataFrame(rows,columns=['date','area','dwellings','source','cell']).to_csv(ROOT/'regional.csv',index=False)
-    report += ['', '### Review before publication', '']
+    report += ['', '### Recorded deviations (see reviews.json for accepted observations)', '']
     for x in series:
         for alert in x['alerts']:
             report.append(f"- {x['date']} {alert}")
@@ -72,10 +72,11 @@ def generate(series):
                '', 'Public cutoff: ' + latest['date']]
     (ROOT/'review.md').write_text('\n'.join(report)+'\n')
     history = [summary(x) for x in approved]
+    reviewed_on = json.loads((ROOT/"reviews.json").read_text()).get(latest["sha256"],{}).get("reviewed",latest["downloaded"][:10])
     dates = SITE / "page-dates.json"
     content = dates.read_text()
     for route in ["/", "/sda-statistics/", "/research/national-snapshot/"] + [f"/research/sda-market-{s.lower()}/" for s in STATES]:
-        content = re.sub(f'"{route}": "[0-9-]+"', lambda m: max(m[0], f'"{route}": "{latest["downloaded"][:10]}"'), content)
+        content = re.sub(f'"{route}": "[0-9-]+"', lambda m: max(m[0], f'"{route}": "{reviewed_on}"'), content)
     dates.write_text(content)
     write(SITE/'sda-history.json', history)
     states = json.loads((SITE/'sda-states.json').read_text())

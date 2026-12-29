@@ -1,1 +1,23 @@
-{}
+{
+  "e5a570830aec460d1ebb17ccb80834003a612b49bf7c41946e82aee4e187e922": {
+    "alerts": [
+      "WA P.5 Robust 39 -> 51"
+    ],
+    "reason": "SDAHC approved use of published counts pending NDIA clarification. Retain the official national commitment total. Do not attribute ambiguous P.3 figures to September.",
+    "reviewed": "2026-12-29"
+  },
+  "49ea3242931a000d9c220a2434d8c57dacb17a1198ea780ad1b53576c97b1069": {
+    "alerts": [
+      "P.3 date/header mismatch: Table P.3 Active providers of SDA supports by State/Territory in quarter 4, 2025-26, ['State/Territory', 'Providers']",
+      "ACT P.4 Total 213 -> 103",
+      "ACT P.9 Participants with SDA in use 214 -> 146",
+      "ACT P.9 Participants SDA eligible, not yet using SDA 140 -> 205",
+      "ACT P.5 Basic 31 -> 3",
+      "ACT P.5 Improved Liveability 59 -> 2",
+      "ACT P.5 Robust 17 -> 5",
+      "WA P.5 Robust 51 -> 62"
+    ],
+    "reason": "SDAHC approved use of published counts pending NDIA clarification. Retain the official national commitment total. Do not attribute ambiguous P.3 figures to September.",
+    "reviewed": "2026-12-29"
+  }
+}

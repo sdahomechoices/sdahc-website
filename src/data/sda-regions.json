@@ -2,21 +2,25 @@
   "ACT": [
     [
       "Australian Capital Territory",
-      211
+      103
     ]
   ],
   "NSW": [
     [
       "Sydney - Parramatta",
-      358
+      346
     ],
     [
       "Sydney - Outer West and Blue Mountains",
-      315
+      340
     ],
     [
       "Newcastle and Lake Macquarie",
-      237
+      247
+    ],
+    [
+      "Sydney - Blacktown",
+      218
     ],
     [
       "Sydney - South West",
@@ -24,51 +28,47 @@
     ],
     [
       "Central Coast",
-      202
-    ],
-    [
-      "Sydney - Blacktown",
-      193
+      206
     ],
     [
       "Sydney - Inner South West",
-      181
+      167
     ],
     [
       "Sydney - Ryde",
-      151
-    ],
-    [
-      "Illawarra",
-      123
+      165
     ],
     [
       "Sydney - Outer South West",
-      120
+      132
+    ],
+    [
+      "Illawarra",
+      125
     ],
     [
       "Sydney - Sutherland",
-      118
-    ],
-    [
-      "Murray",
-      101
+      121
     ],
     [
       "Central West",
+      119
+    ],
+    [
+      "Murray",
+      107
+    ],
+    [
+      "Hunter Valley exc Newcastle",
       93
     ],
     [
       "Sydney - Baulkham Hills and Hawkesbury",
-      90
+      88
     ],
     [
       "Mid North Coast",
-      85
-    ],
-    [
-      "Hunter Valley exc Newcastle",
-      82
+      84
     ],
     [
       "Sydney - Northern Beaches",
@@ -76,43 +76,43 @@
     ],
     [
       "Sydney - North Sydney and Hornsby",
-      79
+      80
     ],
     [
       "Far West and Orana",
-      78
-    ],
-    [
-      "Sydney - Inner West",
       77
     ],
     [
-      "Richmond - Tweed",
+      "Sydney - Inner West",
       75
     ],
     [
-      "New England and North West",
-      67
-    ],
-    [
       "Riverina",
-      66
+      74
     ],
     [
-      "Capital Region",
+      "Richmond - Tweed",
+      70
+    ],
+    [
+      "New England and North West",
       65
     ],
     [
+      "Capital Region",
+      64
+    ],
+    [
       "Sydney - City and Inner South",
-      57
+      58
     ],
     [
       "Southern Highlands and Shoalhaven",
-      36
+      41
     ],
     [
       "Coffs Harbour - Grafton",
-      31
+      29
     ],
     [
       "Sydney - Eastern Suburbs",
@@ -122,85 +122,85 @@
   "NT": [
     [
       "Darwin",
-      111
+      106
     ],
     [
       "Northern Territory - Outback",
-      26
+      28
     ]
   ],
   "QLD": [
     [
       "Logan - Beaudesert",
-      333
+      330
     ],
     [
       "Ipswich",
-      318
+      317
     ],
     [
       "Gold Coast",
-      282
-    ],
-    [
-      "Moreton Bay - North",
-      223
+      308
     ],
     [
       "Wide Bay",
-      217
+      245
+    ],
+    [
+      "Moreton Bay - North",
+      214
     ],
     [
       "Townsville",
-      195
-    ],
-    [
-      "Toowoomba",
-      173
+      204
     ],
     [
       "Brisbane - East",
-      166
+      176
+    ],
+    [
+      "Toowoomba",
+      174
     ],
     [
       "Cairns",
-      164
+      160
     ],
     [
       "Sunshine Coast",
-      146
-    ],
-    [
-      "Brisbane - South",
-      118
+      151
     ],
     [
       "Brisbane - North",
-      107
+      113
+    ],
+    [
+      "Brisbane - South",
+      113
     ],
     [
       "Moreton Bay - South",
-      104
-    ],
-    [
-      "Brisbane Inner City",
-      84
+      111
     ],
     [
       "Central Queensland",
-      80
+      98
+    ],
+    [
+      "Brisbane Inner City",
+      89
     ],
     [
       "Mackay - Isaac - Whitsunday",
-      77
+      81
     ],
     [
       "Brisbane - West",
-      61
+      62
     ],
     [
       "Darling Downs - Maranoa",
-      27
+      28
     ],
     [
       "Queensland - Outback",
@@ -210,45 +210,45 @@
   "SA": [
     [
       "Adelaide - North",
-      665
+      725
     ],
     [
       "Adelaide - South",
-      455
+      478
     ],
     [
       "Adelaide - West",
-      263
+      272
     ],
     [
       "Adelaide - Central and Hills",
-      228
+      244
     ],
     [
       "South Australia - South East",
-      148
+      162
     ],
     [
       "South Australia - Outback",
-      23
+      30
     ],
     [
       "Barossa - Yorke - Mid North",
-      20
+      24
     ]
   ],
   "TAS": [
     [
       "Hobart",
-      80
+      86
     ],
     [
       "Launceston and North East",
-      58
+      61
     ],
     [
       "West and North West",
-      38
+      39
     ],
     [
       "South East",
@@ -258,105 +258,105 @@
   "VIC": [
     [
       "Melbourne - West",
-      750
+      818
     ],
     [
       "Melbourne - South East",
-      534
+      598
     ],
     [
       "Melbourne - North East",
-      402
-    ],
-    [
-      "Melbourne - Inner",
-      302
+      438
     ],
     [
       "Geelong",
-      286
+      322
+    ],
+    [
+      "Melbourne - Inner",
+      319
     ],
     [
       "Ballarat",
-      267
+      294
     ],
     [
       "Melbourne - Inner South",
-      238
+      277
     ],
     [
       "Melbourne - Outer East",
-      210
+      221
     ],
     [
       "Mornington Peninsula",
-      157
-    ],
-    [
-      "Latrobe - Gippsland",
-      145
+      172
     ],
     [
       "Melbourne - North West",
-      144
+      159
     ],
     [
       "Melbourne - Inner East",
-      141
+      152
     ],
     [
       "North West",
-      133
+      142
     ],
     [
-      "Warrnambool and South West",
-      85
+      "Latrobe - Gippsland",
+      132
     ],
     [
       "Bendigo",
-      82
+      98
+    ],
+    [
+      "Warrnambool and South West",
+      89
+    ],
+    [
+      "Shepparton",
+      71
     ],
     [
       "Hume",
       70
-    ],
-    [
-      "Shepparton",
-      67
     ]
   ],
   "WA": [
     [
       "Perth - South East",
-      341
+      404
     ],
     [
       "Perth - South West",
-      275
+      289
     ],
     [
       "Perth - North West",
-      192
+      208
     ],
     [
       "Perth - North East",
-      144
+      190
     ],
     [
       "Mandurah",
-      107
+      117
     ],
     [
       "Perth - Inner",
-      52
+      54
     ],
     [
       "Bunbury",
-      45
+      49
     ],
     [
       "Western Australia - Outback (South)",
-      15
+      17
     ],
     [
       "Western Australia - Wheat Belt",

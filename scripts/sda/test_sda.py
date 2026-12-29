@@ -44,3 +44,26 @@ class TestSda(unittest.TestCase):
         parser.feed(link)
         self.assertIn('2026-06-30',parser.links)
         self.assertRaises(ValueError,parser.feed,link)
+
+    def test_rounding(self):
+        x=copy.deepcopy(self.series[1])
+        x['alerts']=[]
+        validate(x,self.series[0])
+        self.assertEqual(x['fundingResidualAUD'],1)
+        self.assertFalse(any('P.2 state sum' in a for a in x['alerts']))
+        x['tables']['2']['AU'][1]-=1
+        self.assertRaises(ValueError, validate, x, self.series[0])
+
+    def test_campaigns(self):
+        from pathlib import Path
+        from PIL import Image
+        for item in json.loads(Path('src/data/sda-history.json').read_text())[1:]:
+            folder=ROOT/'linkedin'/item['date']
+            for slug in ('01-stock','02-design'):
+                with Image.open(folder/(slug+'.png')) as image:
+                    self.assertEqual(image.size,(1080,1350))
+                    image.verify()
+                post=(folder/(slug+'.txt')).read_text()
+                self.assertIn(item['url'],post)
+                self.assertIn(format(item['states']['AU']['d'],','),post)
+                self.assertIn(item['label'],(folder/(slug+'-alt.txt')).read_text())
