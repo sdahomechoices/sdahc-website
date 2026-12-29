@@ -10,6 +10,7 @@ on:
         description: Check without archiving, opening a PR or emailing
 permissions:
   contents: read
+  id-token: write
 concurrency:
   group: sda-quarterly
   cancel-in-progress: false
@@ -31,17 +32,18 @@ jobs:
         env:
           HAS_APP_ID: ${{ secrets.SDA_APP_ID != '' }}
           HAS_APP_KEY: ${{ secrets.SDA_APP_PRIVATE_KEY != '' }}
-          HAS_ARCHIVE: ${{ secrets.SDA_ARCHIVE_SAS != '' }}
+          HAS_ARCHIVE: ${{ secrets.SDA_SHAREPOINT != '' }}
           HAS_EMAIL: ${{ secrets.RESEND_API_KEY_2 != '' }}
           HAS_FROM: ${{ secrets.SDA_FROM != '' }}
           HAS_TO: ${{ secrets.SDA_TO != '' }}
         run: |
+          echo "archive=$HAS_ARCHIVE" >> "$GITHUB_OUTPUT"
           echo "app=$HAS_APP_ID-$HAS_APP_KEY" >> "$GITHUB_OUTPUT"
           {
             echo '### Configuration (presence only)'
             echo "- SDA_APP_ID present: $HAS_APP_ID"
             echo "- SDA_APP_PRIVATE_KEY present: $HAS_APP_KEY"
-            echo "- SDA_ARCHIVE_SAS present: $HAS_ARCHIVE"
+            echo "- SDA_SHAREPOINT present: $HAS_ARCHIVE"
             echo "- RESEND_API_KEY_2 present: $HAS_EMAIL"
             echo "- SDA_FROM present: $HAS_FROM"
             echo "- SDA_TO present: $HAS_TO"
@@ -65,11 +67,21 @@ jobs:
           if ! git diff --cached --quiet; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-      - name: Private original archive
+      - name: Verify existing SharePoint originals during manual diagnostics
+        if: inputs.dry_run && steps.config.outputs.archive == 'true' && steps.ingest.outputs.changed != 'true'
+        env:
+          SDA_SHAREPOINT: ${{ secrets.SDA_SHAREPOINT }}
+        run: python scripts/sda/ops.py verify
+      - name: Private SharePoint archive
         if: always() && !inputs.dry_run && hashFiles('data/sda/raw/*.xlsx') != ''
         env:
-          SDA_ARCHIVE_SAS: ${{ secrets.SDA_ARCHIVE_SAS }}
-        run: python scripts/sda/ops.py archive
+          SDA_SHAREPOINT: ${{ secrets.SDA_SHAREPOINT }}
+        run: |
+          if [[ -z "$SDA_SHAREPOINT" && "${{ steps.ingest.outputs.changed }}" == "false" ]]; then
+            echo "::warning::SharePoint is not configured. New quarters cannot be released."
+            exit 0
+          fi
+          python scripts/sda/ops.py archive
       - name: Run log
         if: always()
         run: |

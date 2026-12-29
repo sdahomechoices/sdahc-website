@@ -21,7 +21,7 @@ Después de aprobar y fusionar el PR, ejecutá SDA quarterly data en Actions con
 Configurá en GitHub Actions Secrets antes de activar la corrida real:
 
 * SDA_APP_ID y SDA_APP_PRIVATE_KEY de una GitHub App limitada a este repo con Contents y Pull requests en escritura. Su token temporal permite disparar CI sin aprobar ni fusionar.
-* SDA_ARCHIVE_SAS con URL HTTPS de un contenedor Azure Blob privado y SAS de creación. Cada objeto usa su hash y se escribe condicionalmente. Verificá expiración, retención e identidad del contenedor. El manifiesto guarda la fecha y la URL de cada original.
+* SDA_SHAREPOINT con un objeto JSON con las claves tenant, client, drive y folder. Son los identificadores de Entra, de la aplicación, de la biblioteca y de la carpeta Supplement P. No incluyas claves privadas, contraseñas ni tokens. La identidad federada de GitHub para main requiere Files.SelectedOperations.Selected y una autorización write sobre esa carpeta. Revalidá el subject con el endpoint actions/oidc/customization/sub del repo si cambia la configuración de GitHub.
 * RESEND_API_KEY_2, SDA_FROM de un dominio verificado y SDA_TO del destinatario. Revisá también las notificaciones de fallos de Actions por si falla el correo.
 
 ## Si se detiene
@@ -54,3 +54,10 @@ El email de una nueva propuesta incluye un enlace al PR. Revisá el resumen, Fil
 Guardá como favorito [LinkedIn](https://github.com/sdahomechoices/sdahc-website/tree/main/data/sda/linkedin). El índice de textos se actualiza con cada merge. El repositorio es público. No incluyas material confidencial.
 
 Para el envío trimestral usá únicamente RESEND_API_KEY_2. Conservá la clave de la web por separado. Cuando ambos secretos de la app estén disponibles, el diagnóstico manual con dry_run solicita un token temporal limitado al repositorio para comprobar la instalación y los permisos. No crea PR ni envía correo. Si falta alguno, esa prueba se omite. Comprobá tanto Configuration como el resultado del paso Authenticate GitHub App.
+
+
+## SharePoint
+
+La carpeta de cada trimestre contiene un ZIP original, el registro JSON y una copia de consulta XLSX. SharePoint puede modificar metadatos de Office. Para reproducir el hash extraé el XLSX del ZIP y compará su SHA-256 con el registro. No sobrescribas archivos. La corrida verifica el ZIP y el JSON descargándolos de nuevo y bloquea la propuesta si difieren. Un hash nuevo crea otra versión con nombre distinto.
+
+El diagnóstico manual con dry_run verifica el archivo existente sin escribir cuando hay configuración y no hay novedades. Si faltan permisos, comprobá la credencial federada de main, el consentimiento de la aplicación y la asignación de carpeta. En una corrida sin novedades y sin configuración se muestra una advertencia. Un trimestre nuevo requiere el archivo verificado antes de abrir el PR.
