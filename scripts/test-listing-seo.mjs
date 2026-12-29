@@ -85,7 +85,8 @@ export default async function run({ t, section }) {
   const stats = rd('src/data/sda-states.json'); const statsJson = JSON.parse(stats);
   t('the figure is SDAHC Research\'s own, from the same file as the statistics page and the research map', ctx.stateDwellings === statsJson.VIC.d.toLocaleString('en-AU') && ctx.nationalDwellings === statsJson.NATIONAL.d.toLocaleString('en-AU') && ctx.stateName === 'Victoria');
   const statsPage = rd('src/pages/sda-statistics.astro');
-  t('its date and source match what the statistics page states (a stale constant fails here)', statsPage.includes(L.MARKET_FIGURES_AS_AT) && statsPage.includes(L.MARKET_FIGURES_SOURCE.split(';')[0]) && statsPage.includes(statsJson.NATIONAL.d.toLocaleString('en-AU')));
+  const latest = JSON.parse(rd('src/data/sda-history.json')).at(-1);
+  t('its date and source match what the statistics page states (a stale constant fails here)', statsPage.includes('NDIA, {current.quarter}') && statsPage.includes('{current.label}') && statsPage.includes('{format(au.d)}') && latest.label === L.MARKET_FIGURES_AS_AT && L.MARKET_FIGURES_SOURCE.startsWith('NDIA, ' + latest.quarter) && latest.states.AU.d === statsJson.NATIONAL.d);
   t('every state has context and a research page that exists', ['VIC', 'NSW', 'QLD', 'SA', 'WA', 'TAS', 'NT', 'ACT'].every((s) => { const c = L.marketContext(pl({ state: s })); return c && existsSync(join(repoRoot, 'src/pages', c.statePage.replace(/^\//, '').replace(/\/$/, '') + '.astro')); }));
   const links = L.resourceLinks(pl({ state: 'NT' }));
   t('every internal link goes to a real page, with a descriptive anchor and a note', links.length >= 5 && links.every((l) => (existsSync(join(repoRoot, 'src/pages', l.href.replace(/^\//, '').replace(/\/$/, '') + '.astro')) || existsSync(join(repoRoot, 'src/pages', l.href.replace(/^\//, ''), 'index.astro'))) && l.text.length > 8 && l.note.length > 8));

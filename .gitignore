@@ -35,3 +35,7 @@ backup_15072026/
 # local-only draft preview of a real listing (never commit; see scripts/local-preview.mjs)
 .local-preview/
 .env.local
+
+# NDIA originals stay outside the public repository
+data/sda/raw/
+scripts/sda/__pycache__/

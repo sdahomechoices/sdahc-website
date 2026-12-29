@@ -1,10 +1,12 @@
 ---
+import SdaHistory from '../../components/SdaHistory.astro';
+import { current, au, format, share } from '../../data/market';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { researchArticle } from '../../data/seo';
-const schema = [researchArticle("National Snapshot", "Australia's SDA market reached 13,779 enrolled dwellings as at 31 March 2026, growing at an average of 13 new dwellings enrolled per week during Q3 2025-26.", "/research/national-snapshot/")];
+const schema = [researchArticle("National Snapshot", `Australia's SDA market reached ${format(au.d)} enrolled dwellings as at ${current.label}.`, "/research/national-snapshot/")];
 ---
-<BaseLayout title="National Snapshot | SDA Home Choices" description="Australia's SDA market reached 13,779 enrolled dwellings as at 31 March 2026, growing at an average of 13 new dwellings enrolled per week during Q3 2025-26." breadcrumbs={[{ name: 'Research', path: '/research/' }, { name: "National Snapshot", path: '/research/national-snapshot/' }]} schema={schema}>
+<BaseLayout title="National Snapshot | SDA Home Choices" description={`Australia's SDA market reached ${format(au.d)} enrolled dwellings as at ${current.label}.`} breadcrumbs={[{ name: 'Research', path: '/research/' }, { name: "National Snapshot", path: '/research/national-snapshot/' }]} schema={schema}>
   <PageHeader
     updated
     eyebrow="SDAHC Research"
@@ -14,32 +16,34 @@ const schema = [researchArticle("National Snapshot", "Australia's SDA market rea
     <p>Australia's SDA market reached 13,779 enrolled dwellings as at 31 March 2026, growing at an average of 13 new dwellings enrolled per week during Q3 2025-26. High Physical Support remains the dominant design category, accounting for 49% of national supply.</p>
 
     <h2>Key market indicators</h2>
+    <p><a href={current.url}>NDIA Supplement P, {current.label}</a></p>
     <table>
       <tbody>
-        <tr><td>Enrolled SDA dwellings (national)</td><td>13,779</td></tr>
-        <tr><td>Dwelling growth since Q4 2022-23</td><td>+74%</td></tr>
-        <tr><td>Participants living in SDA</td><td>16,263</td></tr>
-        <tr><td>Participants with SDA funding</td><td>25,633</td></tr>
-        <tr><td>Participants not utilising SDA funding</td><td>9,370</td></tr>
-        <tr><td>Active SDA providers</td><td>563</td></tr>
-        <tr><td>High Physical Support share of supply</td><td>49%</td></tr>
+        <tr><td>Enrolled SDA dwellings (national)</td><td>{format(au.d)}</td></tr>
+        <tr><td>Dwelling growth since Q4 2022-23</td><td>+74% (Q3 2025-26)</td></tr>
+        <tr><td>Participants living in SDA</td><td>{format(au.p)}</td></tr>
+        <tr><td>Participants with SDA funding</td><td>25,633 (Q3 2025-26)</td></tr>
+        <tr><td>Participants not utilising SDA funding</td><td>9,370 (Q3 2025-26)</td></tr>
+        <tr><td>Active SDA providers</td><td>{format(au.r)}</td></tr>
+        <tr><td>High Physical Support share of supply</td><td>{share(au.designs['High Physical Support'], au.d)}</td></tr>
       </tbody>
     </table>
 
+    <SdaHistory />
     <h2>Enrolled dwellings by state and territory</h2>
     <p>Detailed analysis for each jurisdiction, including regional distribution, design category profile, supply pipeline and SIL ecosystem depth, is available on our individual state pages.</p>
     <table>
       <thead><tr><th>State or territory</th><th>Enrolled dwellings</th></tr></thead>
       <tbody>
-        <tr><td><a href="/research/sda-market-vic/">Victoria</a></td><td>4,013</td></tr>
-        <tr><td><a href="/research/sda-market-nsw/">New South Wales</a></td><td>3,387</td></tr>
-        <tr><td><a href="/research/sda-market-qld/">Queensland</a></td><td>2,875</td></tr>
-        <tr><td><a href="/research/sda-market-sa/">South Australia</a></td><td>1,802</td></tr>
-        <tr><td><a href="/research/sda-market-wa/">Western Australia</a></td><td>1,178</td></tr>
-        <tr><td><a href="/research/sda-market-act/">Australian Capital Territory</a></td><td>211</td></tr>
-        <tr><td><a href="/research/sda-market-tas/">Tasmania</a></td><td>176</td></tr>
-        <tr><td><a href="/research/sda-market-nt/">Northern Territory</a></td><td>137</td></tr>
-        <tr><td><strong>National total</strong></td><td><strong>13,779</strong></td></tr>
+        <tr><td><a href="/research/sda-market-vic/">Victoria</a></td><td>{format(current.states.VIC.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-nsw/">New South Wales</a></td><td>{format(current.states.NSW.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-qld/">Queensland</a></td><td>{format(current.states.QLD.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-sa/">South Australia</a></td><td>{format(current.states.SA.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-wa/">Western Australia</a></td><td>{format(current.states.WA.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-act/">Australian Capital Territory</a></td><td>{format(current.states.ACT.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-tas/">Tasmania</a></td><td>{format(current.states.TAS.d)}</td></tr>
+        <tr><td><a href="/research/sda-market-nt/">Northern Territory</a></td><td>{format(current.states.NT.d)}</td></tr>
+        <tr><td><strong>National total</strong></td><td><strong>{format(au.d)}</strong></td></tr>
       </tbody>
     </table>
 

@@ -827,7 +827,9 @@ t('the build-time loader never touches Notion or the network', !/notion/i.test(l
 t('no page, component or layout imports the Notion adapter', siteFiles.every((f) => !/listings\/(notion|propose)/.test(rd(f))));
 const pkg = JSON.parse(rd('package.json'));
 t('the build command is unchanged and no build hook calls Notion', pkg.scripts.build === 'astro build' && !('prebuild' in pkg.scripts) && !('postbuild' in pkg.scripts));
-t('only the two known workflows exist (the retired Propose listing snapshot workflow is gone), and the publish workflow cannot deploy by itself (no deploy hook, no Vercel call)', readdirSync(join(repoRoot, '.github/workflows')).sort().join() === 'ci.yml,publish-listing.yml' && !/deploy.?hook|curl|vercel/i.test(stripYaml(rd('.github/workflows/publish-listing.yml'))));
+t('only the three known workflows exist (the retired Propose listing snapshot workflow is gone), and the publish workflow cannot deploy by itself (no deploy hook, no Vercel call)', readdirSync(join(repoRoot, '.github/workflows')).sort().join() === 'ci.yml,publish-listing.yml,sda-quarterly.yml' && !/deploy.?hook|curl|vercel/i.test(stripYaml(rd('.github/workflows/publish-listing.yml'))));
+const quarterlyWorkflow = stripYaml(rd('.github/workflows/sda-quarterly.yml'));
+t('SDA workflow cannot deploy, merge, or access listing credentials', !/deploy.?hook|vercel|gh pr merge|LISTINGS_APP_|NOTION_TOKEN/i.test(quarterlyWorkflow) && quarterlyWorkflow.includes('gh pr create'));
 t('listing files are protected by code owners', /approved\//.test(rd('.github/CODEOWNERS')) && /withdrawn\//.test(rd('.github/CODEOWNERS')));
 t('Notion credentials live in a git-ignored env file', /^\.env\.listings$/m.test(rd('.gitignore')) && /^\.env$/m.test(rd('.gitignore')));
 const secretRe = /\b(secret_[A-Za-z0-9]{30,}|ntn_[A-Za-z0-9]{30,}|re_[A-Za-z0-9]{20,}|Bearer\s+[A-Za-z0-9._-]{30,})\b/;

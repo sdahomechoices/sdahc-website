@@ -1,0 +1,21 @@
+---
+import history from '../data/sda-history.json';
+import { current, format } from '../data/market';
+interface Props { area?: keyof typeof current.states }
+const { area = 'AU' } = Astro.props;
+---
+<h2>Quarterly SDA figures ({area})</h2>
+<div class="series" tabindex="0" role="region" aria-label="Quarterly SDA figures">
+  <table>
+    <thead><tr><th>As at / NDIA Supplement P</th><th>Enrolled dwellings</th><th>Quarterly change</th><th>SDA in use</th><th>Eligible, not yet using SDA</th><th>Annualised commitments (AUD)</th><th>Unfinished dwellings</th></tr></thead>
+    <tbody>{history.map((item, i) => {
+      const row = item.states[area];
+      const diff = i ? row.d - history[i - 1].states[area].d : null;
+      return <tr><th scope="row"><a href={item.url}>{item.label}</a></th>
+        <td>{format(row.d)}</td><td>{diff == null ? 'N/A' : (diff > 0 ? '+' : '') + format(diff)}</td>
+        <td>{format(row.p)}</td><td>{format(row.eligibleUnused)}</td><td>{format(row.f)}</td><td>{format(row.pipeline)}</td></tr>;
+    })}</tbody>
+  </table>
+</div>
+<p>Source: <a href={current.url}>NDIA Supplement P, {current.quarter}</a>, Tables P.2, P.3, P.4, P.5, P.8 and P.9. Payments: not reported in these tables. Eligibility may precede funding approval.</p>
+<style>.series { overflow-x:auto } .series th,.series td { min-width:7rem; vertical-align:top }</style>

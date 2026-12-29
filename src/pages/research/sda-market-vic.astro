@@ -1,4 +1,5 @@
 ---
+import SdaStateTables from "../../components/SdaStateTables.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { researchArticle } from '../../data/seo';
@@ -16,40 +17,7 @@ const schema = [researchArticle("SDA Market: Victoria", "Victoria is the largest
     <AustraliaMap state="VIC" />
   </div></section>
   <section class="section"><div class="prose">
-    <h2>Key figures</h2>
-    <table>
-      <thead><tr><th>Measure</th><th>Figure</th></tr></thead>
-      <tbody>
-      <tr><td>Enrolled dwellings</td><td>4,013</td></tr>
-      <tr><td>Participants in SDA</td><td>5,489</td></tr>
-      <tr><td>SDA funding committed</td><td>$185.3M</td></tr>
-      <tr><td>Active providers</td><td>187</td></tr>
-      </tbody>
-    </table>
-
-    <h2>Enrolled dwellings by SA4 region</h2>
-    <table>
-      <thead><tr><th>Region</th><th>Enrolled dwellings</th></tr></thead>
-      <tbody>
-      <tr><td>Melbourne – West</td><td>750</td></tr>
-      <tr><td>Melbourne – South East</td><td>534</td></tr>
-      <tr><td>Melbourne – North East</td><td>402</td></tr>
-      <tr><td>Melbourne – Inner</td><td>302</td></tr>
-      <tr><td>Geelong</td><td>286</td></tr>
-      </tbody>
-    </table>
-
-    <h2>Design category breakdown</h2>
-    <table>
-      <thead><tr><th>Design category</th><th>Dwellings</th><th>Share</th></tr></thead>
-      <tbody>
-      <tr><td>High Physical Support</td><td>1,829</td><td>46%</td></tr>
-      <tr><td>Robust</td><td>814</td><td>20%</td></tr>
-      <tr><td>Improved Liveability</td><td>644</td><td>16%</td></tr>
-      <tr><td>Fully Accessible</td><td>430</td><td>11%</td></tr>
-      <tr><td>Basic</td><td>285</td><td>7%</td></tr>
-      </tbody>
-    </table>
+    <SdaStateTables area="VIC" />
     <p>Victoria’s combined HPS (46%) and Robust (20%) share of 66% is the highest complexity profile of any state. This reflects institutional SDA development in Melbourne’s inner and middle rings, where participant density and SIL depth made complex-need accommodation commercially viable at scale. Basic (7%) and IL (16%) together represent only 23%, reducing Victoria’s exposure to VFM-driven downgrades relative to NSW and SA. The same HPS concentration carries VFM policy risk if the NDIA tightens HPS eligibility.</p>
 
     <h2>Supply and pipeline</h2>

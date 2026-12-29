@@ -1,0 +1,5836 @@
+{
+  "date": "2026-09-30",
+  "label": "30 September 2026",
+  "url": "https://dataresearch.ndis.gov.au/media/4627/download?attachment",
+  "quarter": "Q1 2026-27",
+  "sha256": "49ea3242931a000d9c220a2434d8c57dacb17a1198ea780ad1b53576c97b1069",
+  "downloaded": "2026-12-28T16:59:04.907557+00:00",
+  "tables": {
+    "1": {
+      "NSW": [
+        3,
+        5267,
+        2789
+      ],
+      "NSW - Hunter New England": [
+        4,
+        745,
+        357
+      ],
+      "NSW - Central Coast": [
+        5,
+        302,
+        138
+      ],
+      "NSW - Far West": [
+        6,
+        null,
+        null
+      ],
+      "NSW - Illawarra Shoalhaven": [
+        7,
+        325,
+        172
+      ],
+      "NSW - Mid North Coast": [
+        8,
+        126,
+        115
+      ],
+      "NSW - Murrumbidgee": [
+        9,
+        253,
+        133
+      ],
+      "NSW - Nepean Blue Mountains": [
+        10,
+        410,
+        147
+      ],
+      "NSW - North Sydney": [
+        11,
+        635,
+        231
+      ],
+      "NSW - Northern NSW": [
+        12,
+        189,
+        146
+      ],
+      "NSW - South Eastern Sydney": [
+        13,
+        411,
+        215
+      ],
+      "NSW - South Western Sydney": [
+        14,
+        543,
+        478
+      ],
+      "NSW - Southern NSW": [
+        15,
+        98,
+        59
+      ],
+      "NSW - Sydney": [
+        16,
+        130,
+        119
+      ],
+      "NSW - Western NSW": [
+        17,
+        274,
+        136
+      ],
+      "NSW - Western Sydney": [
+        18,
+        816,
+        332
+      ],
+      "NSW - Other": [
+        19,
+        null,
+        null
+      ],
+      "VIC": [
+        20,
+        5648,
+        1705
+      ],
+      "VIC - Barwon": [
+        21,
+        439,
+        78
+      ],
+      "VIC - Central Highlands": [
+        22,
+        332,
+        63
+      ],
+      "VIC - Loddon": [
+        23,
+        208,
+        90
+      ],
+      "VIC - North East Melbourne": [
+        24,
+        667,
+        178
+      ],
+      "VIC - Inner Gippsland": [
+        25,
+        141,
+        57
+      ],
+      "VIC - Ovens Murray": [
+        26,
+        120,
+        46
+      ],
+      "VIC - Western District": [
+        27,
+        230,
+        56
+      ],
+      "VIC - Inner East Melbourne": [
+        28,
+        599,
+        136
+      ],
+      "VIC - Outer East Melbourne": [
+        29,
+        417,
+        139
+      ],
+      "VIC - Hume Moreland": [
+        30,
+        244,
+        103
+      ],
+      "VIC - Bayside Peninsula": [
+        31,
+        753,
+        194
+      ],
+      "VIC - Southern Melbourne": [
+        32,
+        494,
+        193
+      ],
+      "VIC - Brimbank Melton": [
+        33,
+        318,
+        87
+      ],
+      "VIC - Western Melbourne": [
+        34,
+        430,
+        153
+      ],
+      "VIC - Goulburn": [
+        35,
+        114,
+        70
+      ],
+      "VIC - Mallee": [
+        36,
+        85,
+        null
+      ],
+      "VIC - Outer Gippsland": [
+        37,
+        null,
+        39
+      ],
+      "VIC - Other": [
+        38,
+        null,
+        null
+      ],
+      "QLD": [
+        39,
+        2938,
+        1636
+      ],
+      "QLD - Bundaberg": [
+        40,
+        94,
+        35
+      ],
+      "QLD - Ipswich": [
+        41,
+        228,
+        145
+      ],
+      "QLD - Mackay": [
+        42,
+        null,
+        null
+      ],
+      "QLD - Toowoomba": [
+        43,
+        207,
+        122
+      ],
+      "QLD - Townsville": [
+        44,
+        141,
+        95
+      ],
+      "QLD - Rockhampton": [
+        45,
+        99,
+        85
+      ],
+      "QLD - Beenleigh": [
+        46,
+        371,
+        151
+      ],
+      "QLD - Brisbane": [
+        47,
+        548,
+        359
+      ],
+      "QLD - Cairns": [
+        48,
+        146,
+        89
+      ],
+      "QLD - Maryborough": [
+        49,
+        122,
+        49
+      ],
+      "QLD - Robina": [
+        50,
+        335,
+        176
+      ],
+      "QLD - Caboolture/Strathpine": [
+        51,
+        351,
+        167
+      ],
+      "QLD - Maroochydore": [
+        52,
+        220,
+        141
+      ],
+      "QLD - Other": [
+        53,
+        null,
+        null
+      ],
+      "WA": [
+        54,
+        904,
+        977
+      ],
+      "WA - North East Metro": [
+        55,
+        142,
+        196
+      ],
+      "WA - Wheat Belt": [
+        56,
+        null,
+        null
+      ],
+      "WA - South Metro": [
+        57,
+        152,
+        100
+      ],
+      "WA - Central South Metro": [
+        58,
+        115,
+        91
+      ],
+      "WA - South West": [
+        59,
+        33,
+        49
+      ],
+      "WA - Goldfields-Esperance": [
+        60,
+        0,
+        32
+      ],
+      "WA - North Metro": [
+        61,
+        137,
+        106
+      ],
+      "WA - Kimberley-Pilbara": [
+        62,
+        null,
+        36
+      ],
+      "WA - South East Metro": [
+        63,
+        192,
+        157
+      ],
+      "WA - Central North Metro": [
+        64,
+        104,
+        163
+      ],
+      "WA - Great Southern": [
+        65,
+        null,
+        30
+      ],
+      "WA - Midwest-Gascoyne": [
+        66,
+        23,
+        11
+      ],
+      "WA - Other": [
+        67,
+        0,
+        null
+      ],
+      "SA": [
+        68,
+        1704,
+        838
+      ],
+      "SA - Adelaide Hills": [
+        69,
+        41,
+        23
+      ],
+      "SA - Barossa, Light and Lower North": [
+        70,
+        28,
+        23
+      ],
+      "SA - Eastern Adelaide": [
+        71,
+        195,
+        80
+      ],
+      "SA - Eyre and Western": [
+        72,
+        11,
+        20
+      ],
+      "SA - Far North (SA)": [
+        73,
+        null,
+        11
+      ],
+      "SA - Fleurieu and Kangaroo Island": [
+        74,
+        35,
+        27
+      ],
+      "SA - Limestone Coast": [
+        75,
+        33,
+        32
+      ],
+      "SA - Murray and Mallee": [
+        76,
+        50,
+        24
+      ],
+      "SA - Northern Adelaide": [
+        77,
+        660,
+        282
+      ],
+      "SA - Southern Adelaide": [
+        78,
+        475,
+        226
+      ],
+      "SA - Western Adelaide": [
+        79,
+        146,
+        72
+      ],
+      "SA - Yorke and Mid North": [
+        80,
+        22,
+        null
+      ],
+      "SA - Other": [
+        81,
+        0,
+        null
+      ],
+      "TAS": [
+        82,
+        159,
+        356
+      ],
+      "TAS - North": [
+        83,
+        70,
+        91
+      ],
+      "TAS - North West": [
+        84,
+        42,
+        80
+      ],
+      "TAS - South East": [
+        85,
+        36,
+        null
+      ],
+      "TAS - South West": [
+        86,
+        11,
+        112
+      ],
+      "TAS - Other": [
+        87,
+        null,
+        null
+      ],
+      "ACT": [
+        88,
+        146,
+        205
+      ],
+      "ACT - district": [
+        89,
+        146,
+        205
+      ],
+      "ACT - Other": [
+        90,
+        0,
+        0
+      ],
+      "NT": [
+        91,
+        130,
+        182
+      ],
+      "NT - Barkly": [
+        92,
+        0,
+        null
+      ],
+      "NT - Central Australia": [
+        93,
+        16,
+        62
+      ],
+      "NT - Darwin Remote": [
+        94,
+        0,
+        null
+      ],
+      "NT - Darwin Urban": [
+        95,
+        94,
+        87
+      ],
+      "NT - East Arnhem": [
+        96,
+        null,
+        null
+      ],
+      "NT - Katherine": [
+        97,
+        13,
+        16
+      ],
+      "NT - Other": [
+        98,
+        null,
+        null
+      ],
+      "OT": [
+        99,
+        0,
+        0
+      ],
+      "Missing": [
+        100,
+        0,
+        0
+      ],
+      "AU": [
+        101,
+        16896,
+        8688
+      ]
+    },
+    "2": {
+      "NSW": [
+        3,
+        192467090
+      ],
+      "VIC": [
+        4,
+        206349611
+      ],
+      "QLD": [
+        5,
+        169754478
+      ],
+      "WA": [
+        6,
+        64288442
+      ],
+      "SA": [
+        7,
+        71141538
+      ],
+      "TAS": [
+        8,
+        9256620
+      ],
+      "ACT": [
+        9,
+        8110954
+      ],
+      "NT": [
+        10,
+        8789662
+      ],
+      "Other Territories": [
+        11,
+        null
+      ],
+      "Missing": [
+        12,
+        null
+      ],
+      "AU": [
+        13,
+        730158395
+      ]
+    },
+    "4": {
+      "ACT": [
+        3,
+        5,
+        0,
+        96,
+        2,
+        103
+      ],
+      "ACT - Australian Capital Territory": [
+        4,
+        5,
+        0,
+        96,
+        2,
+        103
+      ],
+      "NSW": [
+        5,
+        1149,
+        47,
+        2262,
+        40,
+        3498
+      ],
+      "NSW - Capital Region": [
+        6,
+        48,
+        0,
+        16,
+        0,
+        64
+      ],
+      "NSW - Central Coast": [
+        7,
+        60,
+        2,
+        143,
+        1,
+        206
+      ],
+      "NSW - Central West": [
+        8,
+        44,
+        2,
+        71,
+        2,
+        119
+      ],
+      "NSW - Coffs Harbour - Grafton": [
+        9,
+        21,
+        4,
+        4,
+        0,
+        29
+      ],
+      "NSW - Far West and Orana": [
+        10,
+        42,
+        4,
+        31,
+        0,
+        77
+      ],
+      "NSW - Hunter Valley exc Newcastle": [
+        11,
+        30,
+        1,
+        60,
+        2,
+        93
+      ],
+      "NSW - Illawarra": [
+        12,
+        38,
+        1,
+        86,
+        0,
+        125
+      ],
+      "NSW - Mid North Coast": [
+        13,
+        42,
+        2,
+        40,
+        0,
+        84
+      ],
+      "NSW - Murray": [
+        14,
+        51,
+        1,
+        55,
+        0,
+        107
+      ],
+      "NSW - New England and North West": [
+        15,
+        24,
+        2,
+        39,
+        0,
+        65
+      ],
+      "NSW - Newcastle and Lake Macquarie": [
+        16,
+        68,
+        1,
+        176,
+        2,
+        247
+      ],
+      "NSW - Richmond - Tweed": [
+        17,
+        31,
+        1,
+        35,
+        3,
+        70
+      ],
+      "NSW - Riverina": [
+        18,
+        21,
+        1,
+        51,
+        1,
+        74
+      ],
+      "NSW - Southern Highlands and Shoalhaven": [
+        19,
+        10,
+        0,
+        31,
+        0,
+        41
+      ],
+      "NSW - Sydney - Baulkham Hills and Hawkesbury": [
+        20,
+        39,
+        6,
+        42,
+        1,
+        88
+      ],
+      "NSW - Sydney - Blacktown": [
+        21,
+        63,
+        4,
+        149,
+        2,
+        218
+      ],
+      "NSW - Sydney - City and Inner South": [
+        22,
+        14,
+        2,
+        36,
+        6,
+        58
+      ],
+      "NSW - Sydney - Eastern Suburbs": [
+        23,
+        10,
+        1,
+        5,
+        1,
+        17
+      ],
+      "NSW - Sydney - Inner South West": [
+        24,
+        68,
+        2,
+        94,
+        3,
+        167
+      ],
+      "NSW - Sydney - Inner West": [
+        25,
+        15,
+        1,
+        59,
+        0,
+        75
+      ],
+      "NSW - Sydney - North Sydney and Hornsby": [
+        26,
+        20,
+        1,
+        56,
+        3,
+        80
+      ],
+      "NSW - Sydney - Northern Beaches": [
+        27,
+        28,
+        1,
+        52,
+        0,
+        81
+      ],
+      "NSW - Sydney - Outer South West": [
+        28,
+        38,
+        0,
+        92,
+        2,
+        132
+      ],
+      "NSW - Sydney - Outer West and Blue Mountains": [
+        29,
+        74,
+        2,
+        257,
+        7,
+        340
+      ],
+      "NSW - Sydney - Parramatta": [
+        30,
+        95,
+        0,
+        249,
+        2,
+        346
+      ],
+      "NSW - Sydney - Ryde": [
+        31,
+        66,
+        1,
+        98,
+        0,
+        165
+      ],
+      "NSW - Sydney - South West": [
+        32,
+        38,
+        0,
+        169,
+        2,
+        209
+      ],
+      "NSW - Sydney - Sutherland": [
+        33,
+        51,
+        4,
+        66,
+        0,
+        121
+      ],
+      "NT": [
+        34,
+        15,
+        0,
+        117,
+        2,
+        134
+      ],
+      "NT - Darwin": [
+        35,
+        10,
+        0,
+        94,
+        2,
+        106
+      ],
+      "NT - Northern Territory - Outback": [
+        36,
+        5,
+        0,
+        23,
+        0,
+        28
+      ],
+      "QLD": [
+        37,
+        324,
+        21,
+        2611,
+        18,
+        2974
+      ],
+      "QLD - Brisbane - East": [
+        38,
+        11,
+        0,
+        164,
+        1,
+        176
+      ],
+      "QLD - Brisbane - North": [
+        39,
+        17,
+        0,
+        95,
+        1,
+        113
+      ],
+      "QLD - Brisbane - South": [
+        40,
+        4,
+        2,
+        107,
+        0,
+        113
+      ],
+      "QLD - Brisbane - West": [
+        41,
+        43,
+        2,
+        16,
+        1,
+        62
+      ],
+      "QLD - Brisbane Inner City": [
+        42,
+        3,
+        0,
+        85,
+        1,
+        89
+      ],
+      "QLD - Cairns": [
+        43,
+        9,
+        1,
+        150,
+        0,
+        160
+      ],
+      "QLD - Central Queensland": [
+        44,
+        25,
+        2,
+        70,
+        1,
+        98
+      ],
+      "QLD - Darling Downs - Maranoa": [
+        45,
+        2,
+        1,
+        24,
+        1,
+        28
+      ],
+      "QLD - Gold Coast": [
+        46,
+        23,
+        2,
+        281,
+        2,
+        308
+      ],
+      "QLD - Ipswich": [
+        47,
+        37,
+        1,
+        278,
+        1,
+        317
+      ],
+      "QLD - Logan - Beaudesert": [
+        48,
+        16,
+        0,
+        314,
+        0,
+        330
+      ],
+      "QLD - Mackay - Isaac - Whitsunday": [
+        49,
+        5,
+        0,
+        76,
+        0,
+        81
+      ],
+      "QLD - Moreton Bay - North": [
+        50,
+        19,
+        1,
+        192,
+        2,
+        214
+      ],
+      "QLD - Moreton Bay - South": [
+        51,
+        14,
+        0,
+        97,
+        0,
+        111
+      ],
+      "QLD - Queensland - Outback": [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "QLD - Sunshine Coast": [
+        53,
+        15,
+        1,
+        133,
+        2,
+        151
+      ],
+      "QLD - Toowoomba": [
+        54,
+        10,
+        4,
+        160,
+        0,
+        174
+      ],
+      "QLD - Townsville": [
+        55,
+        26,
+        2,
+        174,
+        2,
+        204
+      ],
+      "QLD - Wide Bay": [
+        56,
+        45,
+        2,
+        195,
+        3,
+        245
+      ],
+      "SA": [
+        57,
+        862,
+        4,
+        1062,
+        7,
+        1935
+      ],
+      "SA - Adelaide - Central and Hills": [
+        58,
+        70,
+        1,
+        171,
+        2,
+        244
+      ],
+      "SA - Adelaide - North": [
+        59,
+        288,
+        1,
+        433,
+        3,
+        725
+      ],
+      "SA - Adelaide - South": [
+        60,
+        253,
+        1,
+        222,
+        2,
+        478
+      ],
+      "SA - Adelaide - West": [
+        61,
+        139,
+        0,
+        133,
+        0,
+        272
+      ],
+      "SA - Barossa - Yorke - Mid North": [
+        62,
+        8,
+        1,
+        15,
+        0,
+        24
+      ],
+      "SA - South Australia - Outback": [
+        63,
+        17,
+        0,
+        13,
+        0,
+        30
+      ],
+      "SA - South Australia - South East": [
+        64,
+        87,
+        0,
+        75,
+        0,
+        162
+      ],
+      "TAS": [
+        65,
+        13,
+        3,
+        166,
+        4,
+        186
+      ],
+      "TAS - Hobart": [
+        66,
+        4,
+        0,
+        82,
+        0,
+        86
+      ],
+      "TAS - Launceston and North East": [
+        67,
+        5,
+        2,
+        50,
+        4,
+        61
+      ],
+      "TAS - South East": [
+        68,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "TAS - West and North West": [
+        69,
+        4,
+        1,
+        34,
+        0,
+        39
+      ],
+      "VIC": [
+        70,
+        1127,
+        72,
+        3066,
+        107,
+        4372
+      ],
+      "VIC - Ballarat": [
+        71,
+        43,
+        2,
+        243,
+        6,
+        294
+      ],
+      "VIC - Bendigo": [
+        72,
+        30,
+        0,
+        68,
+        0,
+        98
+      ],
+      "VIC - Geelong": [
+        73,
+        51,
+        2,
+        258,
+        11,
+        322
+      ],
+      "VIC - Hume": [
+        74,
+        48,
+        1,
+        19,
+        2,
+        70
+      ],
+      "VIC - Latrobe - Gippsland": [
+        75,
+        61,
+        7,
+        63,
+        1,
+        132
+      ],
+      "VIC - Melbourne - Inner": [
+        76,
+        42,
+        6,
+        255,
+        16,
+        319
+      ],
+      "VIC - Melbourne - Inner East": [
+        77,
+        78,
+        9,
+        65,
+        0,
+        152
+      ],
+      "VIC - Melbourne - Inner South": [
+        78,
+        96,
+        9,
+        156,
+        16,
+        277
+      ],
+      "VIC - Melbourne - North East": [
+        79,
+        144,
+        4,
+        274,
+        16,
+        438
+      ],
+      "VIC - Melbourne - North West": [
+        80,
+        42,
+        3,
+        114,
+        0,
+        159
+      ],
+      "VIC - Melbourne - Outer East": [
+        81,
+        122,
+        3,
+        89,
+        7,
+        221
+      ],
+      "VIC - Melbourne - South East": [
+        82,
+        117,
+        5,
+        467,
+        9,
+        598
+      ],
+      "VIC - Melbourne - West": [
+        83,
+        69,
+        7,
+        733,
+        9,
+        818
+      ],
+      "VIC - Mornington Peninsula": [
+        84,
+        53,
+        4,
+        108,
+        7,
+        172
+      ],
+      "VIC - North West": [
+        85,
+        68,
+        6,
+        62,
+        6,
+        142
+      ],
+      "VIC - Shepparton": [
+        86,
+        29,
+        3,
+        39,
+        0,
+        71
+      ],
+      "VIC - Warrnambool and South West": [
+        87,
+        34,
+        1,
+        53,
+        1,
+        89
+      ],
+      "WA": [
+        88,
+        9,
+        1,
+        1325,
+        0,
+        1335
+      ],
+      "WA - Bunbury": [
+        89,
+        0,
+        0,
+        49,
+        0,
+        49
+      ],
+      "WA - Mandurah": [
+        90,
+        0,
+        0,
+        117,
+        0,
+        117
+      ],
+      "WA - Perth - Inner": [
+        91,
+        5,
+        0,
+        49,
+        0,
+        54
+      ],
+      "WA - Perth - North East": [
+        92,
+        1,
+        1,
+        188,
+        0,
+        190
+      ],
+      "WA - Perth - North West": [
+        93,
+        1,
+        0,
+        207,
+        0,
+        208
+      ],
+      "WA - Perth - South East": [
+        94,
+        2,
+        0,
+        402,
+        0,
+        404
+      ],
+      "WA - Perth - South West": [
+        95,
+        0,
+        0,
+        289,
+        0,
+        289
+      ],
+      "WA - Western Australia - Outback (North)": [
+        96,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "WA - Western Australia - Outback (South)": [
+        97,
+        0,
+        0,
+        17,
+        0,
+        17
+      ],
+      "WA - Western Australia - Wheat Belt": [
+        98,
+        0,
+        0,
+        6,
+        0,
+        6
+      ],
+      "AU": [
+        99,
+        3504,
+        148,
+        10705,
+        180,
+        14537
+      ]
+    },
+    "5": {
+      "ACT": [
+        3,
+        3,
+        2,
+        90,
+        5,
+        2,
+        1,
+        103
+      ],
+      "ACT - Australian Capital Territory": [
+        4,
+        3,
+        2,
+        90,
+        5,
+        2,
+        1,
+        103
+      ],
+      "NSW": [
+        5,
+        954,
+        541,
+        1470,
+        275,
+        239,
+        19,
+        3498
+      ],
+      "NSW - Capital Region": [
+        6,
+        46,
+        0,
+        10,
+        3,
+        5,
+        0,
+        64
+      ],
+      "NSW - Central Coast": [
+        7,
+        54,
+        14,
+        115,
+        8,
+        15,
+        0,
+        206
+      ],
+      "NSW - Central West": [
+        8,
+        32,
+        15,
+        33,
+        26,
+        12,
+        1,
+        119
+      ],
+      "NSW - Coffs Harbour - Grafton": [
+        9,
+        16,
+        3,
+        6,
+        2,
+        2,
+        0,
+        29
+      ],
+      "NSW - Far West and Orana": [
+        10,
+        39,
+        9,
+        12,
+        9,
+        5,
+        3,
+        77
+      ],
+      "NSW - Hunter Valley exc Newcastle": [
+        11,
+        24,
+        5,
+        28,
+        21,
+        15,
+        0,
+        93
+      ],
+      "NSW - Illawarra": [
+        12,
+        39,
+        19,
+        64,
+        3,
+        0,
+        0,
+        125
+      ],
+      "NSW - Mid North Coast": [
+        13,
+        38,
+        12,
+        14,
+        11,
+        9,
+        0,
+        84
+      ],
+      "NSW - Murray": [
+        14,
+        34,
+        19,
+        27,
+        17,
+        7,
+        3,
+        107
+      ],
+      "NSW - New England and North West": [
+        15,
+        15,
+        16,
+        19,
+        2,
+        12,
+        1,
+        65
+      ],
+      "NSW - Newcastle and Lake Macquarie": [
+        16,
+        60,
+        16,
+        143,
+        13,
+        11,
+        4,
+        247
+      ],
+      "NSW - Richmond - Tweed": [
+        17,
+        25,
+        15,
+        14,
+        8,
+        8,
+        0,
+        70
+      ],
+      "NSW - Riverina": [
+        18,
+        20,
+        15,
+        25,
+        5,
+        9,
+        0,
+        74
+      ],
+      "NSW - Southern Highlands and Shoalhaven": [
+        19,
+        7,
+        7,
+        19,
+        7,
+        0,
+        1,
+        41
+      ],
+      "NSW - Sydney - Baulkham Hills and Hawkesbury": [
+        20,
+        30,
+        15,
+        34,
+        2,
+        7,
+        0,
+        88
+      ],
+      "NSW - Sydney - Blacktown": [
+        21,
+        56,
+        16,
+        117,
+        16,
+        13,
+        0,
+        218
+      ],
+      "NSW - Sydney - City and Inner South": [
+        22,
+        13,
+        29,
+        10,
+        6,
+        0,
+        0,
+        58
+      ],
+      "NSW - Sydney - Eastern Suburbs": [
+        23,
+        10,
+        0,
+        1,
+        5,
+        0,
+        1,
+        17
+      ],
+      "NSW - Sydney - Inner South West": [
+        24,
+        65,
+        12,
+        77,
+        1,
+        12,
+        0,
+        167
+      ],
+      "NSW - Sydney - Inner West": [
+        25,
+        14,
+        42,
+        14,
+        5,
+        0,
+        0,
+        75
+      ],
+      "NSW - Sydney - North Sydney and Hornsby": [
+        26,
+        19,
+        9,
+        36,
+        9,
+        5,
+        2,
+        80
+      ],
+      "NSW - Sydney - Northern Beaches": [
+        27,
+        27,
+        6,
+        33,
+        3,
+        12,
+        0,
+        81
+      ],
+      "NSW - Sydney - Outer South West": [
+        28,
+        32,
+        14,
+        67,
+        17,
+        1,
+        1,
+        132
+      ],
+      "NSW - Sydney - Outer West and Blue Mountains": [
+        29,
+        53,
+        92,
+        145,
+        22,
+        28,
+        0,
+        340
+      ],
+      "NSW - Sydney - Parramatta": [
+        30,
+        73,
+        62,
+        187,
+        18,
+        6,
+        0,
+        346
+      ],
+      "NSW - Sydney - Ryde": [
+        31,
+        35,
+        17,
+        85,
+        5,
+        23,
+        0,
+        165
+      ],
+      "NSW - Sydney - South West": [
+        32,
+        30,
+        41,
+        98,
+        20,
+        20,
+        0,
+        209
+      ],
+      "NSW - Sydney - Sutherland": [
+        33,
+        48,
+        21,
+        37,
+        11,
+        2,
+        2,
+        121
+      ],
+      "NT": [
+        34,
+        5,
+        4,
+        82,
+        20,
+        17,
+        6,
+        134
+      ],
+      "NT - Darwin": [
+        35,
+        3,
+        3,
+        66,
+        20,
+        13,
+        1,
+        106
+      ],
+      "NT - Northern Territory - Outback": [
+        36,
+        2,
+        1,
+        16,
+        0,
+        4,
+        5,
+        28
+      ],
+      "QLD": [
+        37,
+        95,
+        313,
+        1887,
+        439,
+        231,
+        9,
+        2974
+      ],
+      "QLD - Brisbane - East": [
+        38,
+        4,
+        19,
+        137,
+        11,
+        4,
+        1,
+        176
+      ],
+      "QLD - Brisbane - North": [
+        39,
+        9,
+        23,
+        72,
+        3,
+        5,
+        1,
+        113
+      ],
+      "QLD - Brisbane - South": [
+        40,
+        0,
+        5,
+        89,
+        1,
+        15,
+        3,
+        113
+      ],
+      "QLD - Brisbane - West": [
+        41,
+        1,
+        21,
+        40,
+        0,
+        0,
+        0,
+        62
+      ],
+      "QLD - Brisbane Inner City": [
+        42,
+        0,
+        8,
+        75,
+        0,
+        6,
+        0,
+        89
+      ],
+      "QLD - Cairns": [
+        43,
+        1,
+        5,
+        103,
+        31,
+        20,
+        0,
+        160
+      ],
+      "QLD - Central Queensland": [
+        44,
+        9,
+        9,
+        51,
+        9,
+        19,
+        1,
+        98
+      ],
+      "QLD - Darling Downs - Maranoa": [
+        45,
+        1,
+        7,
+        13,
+        4,
+        3,
+        0,
+        28
+      ],
+      "QLD - Gold Coast": [
+        46,
+        8,
+        21,
+        237,
+        16,
+        26,
+        0,
+        308
+      ],
+      "QLD - Ipswich": [
+        47,
+        15,
+        25,
+        163,
+        101,
+        13,
+        0,
+        317
+      ],
+      "QLD - Logan - Beaudesert": [
+        48,
+        8,
+        35,
+        213,
+        66,
+        8,
+        0,
+        330
+      ],
+      "QLD - Mackay - Isaac - Whitsunday": [
+        49,
+        0,
+        5,
+        57,
+        15,
+        2,
+        2,
+        81
+      ],
+      "QLD - Moreton Bay - North": [
+        50,
+        2,
+        16,
+        141,
+        45,
+        10,
+        0,
+        214
+      ],
+      "QLD - Moreton Bay - South": [
+        51,
+        1,
+        14,
+        80,
+        8,
+        8,
+        0,
+        111
+      ],
+      "QLD - Queensland - Outback": [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "QLD - Sunshine Coast": [
+        53,
+        3,
+        16,
+        87,
+        21,
+        24,
+        0,
+        151
+      ],
+      "QLD - Toowoomba": [
+        54,
+        8,
+        22,
+        91,
+        38,
+        15,
+        0,
+        174
+      ],
+      "QLD - Townsville": [
+        55,
+        10,
+        15,
+        135,
+        29,
+        15,
+        0,
+        204
+      ],
+      "QLD - Wide Bay": [
+        56,
+        15,
+        47,
+        103,
+        41,
+        38,
+        1,
+        245
+      ],
+      "SA": [
+        57,
+        442,
+        389,
+        743,
+        176,
+        178,
+        7,
+        1935
+      ],
+      "SA - Adelaide - Central and Hills": [
+        58,
+        47,
+        31,
+        145,
+        9,
+        12,
+        0,
+        244
+      ],
+      "SA - Adelaide - North": [
+        59,
+        105,
+        172,
+        297,
+        84,
+        64,
+        3,
+        725
+      ],
+      "SA - Adelaide - South": [
+        60,
+        138,
+        67,
+        167,
+        37,
+        66,
+        3,
+        478
+      ],
+      "SA - Adelaide - West": [
+        61,
+        87,
+        73,
+        76,
+        16,
+        19,
+        1,
+        272
+      ],
+      "SA - Barossa - Yorke - Mid North": [
+        62,
+        7,
+        2,
+        9,
+        6,
+        0,
+        0,
+        24
+      ],
+      "SA - South Australia - Outback": [
+        63,
+        13,
+        6,
+        6,
+        5,
+        0,
+        0,
+        30
+      ],
+      "SA - South Australia - South East": [
+        64,
+        45,
+        38,
+        43,
+        19,
+        17,
+        0,
+        162
+      ],
+      "TAS": [
+        65,
+        4,
+        34,
+        98,
+        22,
+        25,
+        3,
+        186
+      ],
+      "TAS - Hobart": [
+        66,
+        3,
+        0,
+        67,
+        12,
+        4,
+        0,
+        86
+      ],
+      "TAS - Launceston and North East": [
+        67,
+        1,
+        13,
+        27,
+        5,
+        14,
+        1,
+        61
+      ],
+      "TAS - South East": [
+        68,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "TAS - West and North West": [
+        69,
+        0,
+        21,
+        4,
+        5,
+        7,
+        2,
+        39
+      ],
+      "VIC": [
+        70,
+        271,
+        670,
+        2076,
+        912,
+        431,
+        12,
+        4372
+      ],
+      "VIC - Ballarat": [
+        71,
+        9,
+        91,
+        96,
+        83,
+        12,
+        3,
+        294
+      ],
+      "VIC - Bendigo": [
+        72,
+        3,
+        20,
+        44,
+        26,
+        5,
+        0,
+        98
+      ],
+      "VIC - Geelong": [
+        73,
+        11,
+        40,
+        189,
+        73,
+        8,
+        1,
+        322
+      ],
+      "VIC - Hume": [
+        74,
+        20,
+        12,
+        19,
+        8,
+        9,
+        2,
+        70
+      ],
+      "VIC - Latrobe - Gippsland": [
+        75,
+        16,
+        38,
+        44,
+        25,
+        9,
+        0,
+        132
+      ],
+      "VIC - Melbourne - Inner": [
+        76,
+        18,
+        42,
+        249,
+        4,
+        6,
+        0,
+        319
+      ],
+      "VIC - Melbourne - Inner East": [
+        77,
+        12,
+        24,
+        64,
+        18,
+        34,
+        0,
+        152
+      ],
+      "VIC - Melbourne - Inner South": [
+        78,
+        32,
+        39,
+        143,
+        12,
+        50,
+        1,
+        277
+      ],
+      "VIC - Melbourne - North East": [
+        79,
+        23,
+        70,
+        183,
+        95,
+        65,
+        2,
+        438
+      ],
+      "VIC - Melbourne - North West": [
+        80,
+        5,
+        19,
+        76,
+        38,
+        21,
+        0,
+        159
+      ],
+      "VIC - Melbourne - Outer East": [
+        81,
+        29,
+        34,
+        66,
+        25,
+        66,
+        1,
+        221
+      ],
+      "VIC - Melbourne - South East": [
+        82,
+        31,
+        79,
+        299,
+        160,
+        29,
+        0,
+        598
+      ],
+      "VIC - Melbourne - West": [
+        83,
+        6,
+        61,
+        428,
+        275,
+        47,
+        1,
+        818
+      ],
+      "VIC - Mornington Peninsula": [
+        84,
+        11,
+        32,
+        74,
+        28,
+        26,
+        1,
+        172
+      ],
+      "VIC - North West": [
+        85,
+        19,
+        38,
+        38,
+        13,
+        34,
+        0,
+        142
+      ],
+      "VIC - Shepparton": [
+        86,
+        8,
+        20,
+        23,
+        15,
+        5,
+        0,
+        71
+      ],
+      "VIC - Warrnambool and South West": [
+        87,
+        18,
+        11,
+        41,
+        14,
+        5,
+        0,
+        89
+      ],
+      "WA": [
+        88,
+        2,
+        73,
+        1077,
+        62,
+        110,
+        11,
+        1335
+      ],
+      "WA - Bunbury": [
+        89,
+        0,
+        0,
+        47,
+        0,
+        2,
+        0,
+        49
+      ],
+      "WA - Mandurah": [
+        90,
+        0,
+        5,
+        93,
+        3,
+        13,
+        3,
+        117
+      ],
+      "WA - Perth - Inner": [
+        91,
+        0,
+        0,
+        49,
+        0,
+        5,
+        0,
+        54
+      ],
+      "WA - Perth - North East": [
+        92,
+        1,
+        9,
+        160,
+        7,
+        12,
+        1,
+        190
+      ],
+      "WA - Perth - North West": [
+        93,
+        1,
+        14,
+        166,
+        17,
+        9,
+        1,
+        208
+      ],
+      "WA - Perth - South East": [
+        94,
+        0,
+        32,
+        310,
+        16,
+        44,
+        2,
+        404
+      ],
+      "WA - Perth - South West": [
+        95,
+        0,
+        13,
+        239,
+        16,
+        19,
+        2,
+        289
+      ],
+      "WA - Western Australia - Outback (North)": [
+        96,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "WA - Western Australia - Outback (South)": [
+        97,
+        0,
+        0,
+        8,
+        2,
+        5,
+        2,
+        17
+      ],
+      "WA - Western Australia - Wheat Belt": [
+        98,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        6
+      ],
+      "AU": [
+        99,
+        1776,
+        2026,
+        7523,
+        1911,
+        1233,
+        68,
+        14537
+      ]
+    },
+    "6": {
+      "ACT": [
+        3,
+        75,
+        17,
+        4,
+        4,
+        3,
+        0,
+        103
+      ],
+      "ACT - Australian Capital Territory": [
+        4,
+        75,
+        17,
+        4,
+        4,
+        3,
+        0,
+        103
+      ],
+      "NSW": [
+        5,
+        1727,
+        500,
+        343,
+        296,
+        585,
+        47,
+        3498
+      ],
+      "NSW - Capital Region": [
+        6,
+        30,
+        8,
+        3,
+        8,
+        15,
+        0,
+        64
+      ],
+      "NSW - Central Coast": [
+        7,
+        102,
+        31,
+        18,
+        15,
+        38,
+        2,
+        206
+      ],
+      "NSW - Central West": [
+        8,
+        38,
+        26,
+        10,
+        14,
+        29,
+        2,
+        119
+      ],
+      "NSW - Coffs Harbour - Grafton": [
+        9,
+        6,
+        4,
+        6,
+        2,
+        7,
+        4,
+        29
+      ],
+      "NSW - Far West and Orana": [
+        10,
+        32,
+        14,
+        6,
+        12,
+        9,
+        4,
+        77
+      ],
+      "NSW - Hunter Valley exc Newcastle": [
+        11,
+        30,
+        19,
+        16,
+        11,
+        16,
+        1,
+        93
+      ],
+      "NSW - Illawarra": [
+        12,
+        59,
+        7,
+        23,
+        9,
+        26,
+        1,
+        125
+      ],
+      "NSW - Mid North Coast": [
+        13,
+        23,
+        24,
+        19,
+        1,
+        15,
+        2,
+        84
+      ],
+      "NSW - Murray": [
+        14,
+        51,
+        19,
+        13,
+        7,
+        16,
+        1,
+        107
+      ],
+      "NSW - New England and North West": [
+        15,
+        19,
+        18,
+        7,
+        2,
+        17,
+        2,
+        65
+      ],
+      "NSW - Newcastle and Lake Macquarie": [
+        16,
+        109,
+        50,
+        33,
+        18,
+        36,
+        1,
+        247
+      ],
+      "NSW - Richmond - Tweed": [
+        17,
+        27,
+        8,
+        12,
+        5,
+        17,
+        1,
+        70
+      ],
+      "NSW - Riverina": [
+        18,
+        26,
+        15,
+        12,
+        11,
+        9,
+        1,
+        74
+      ],
+      "NSW - Southern Highlands and Shoalhaven": [
+        19,
+        4,
+        9,
+        15,
+        3,
+        10,
+        0,
+        41
+      ],
+      "NSW - Sydney - Baulkham Hills and Hawkesbury": [
+        20,
+        33,
+        4,
+        3,
+        16,
+        26,
+        6,
+        88
+      ],
+      "NSW - Sydney - Blacktown": [
+        21,
+        110,
+        19,
+        22,
+        21,
+        42,
+        4,
+        218
+      ],
+      "NSW - Sydney - City and Inner South": [
+        22,
+        24,
+        15,
+        3,
+        5,
+        9,
+        2,
+        58
+      ],
+      "NSW - Sydney - Eastern Suburbs": [
+        23,
+        3,
+        0,
+        1,
+        4,
+        8,
+        1,
+        17
+      ],
+      "NSW - Sydney - Inner South West": [
+        24,
+        90,
+        13,
+        11,
+        11,
+        40,
+        2,
+        167
+      ],
+      "NSW - Sydney - Inner West": [
+        25,
+        56,
+        0,
+        4,
+        4,
+        10,
+        1,
+        75
+      ],
+      "NSW - Sydney - North Sydney and Hornsby": [
+        26,
+        48,
+        9,
+        4,
+        6,
+        12,
+        1,
+        80
+      ],
+      "NSW - Sydney - Northern Beaches": [
+        27,
+        24,
+        10,
+        6,
+        12,
+        28,
+        1,
+        81
+      ],
+      "NSW - Sydney - Outer South West": [
+        28,
+        66,
+        20,
+        13,
+        18,
+        15,
+        0,
+        132
+      ],
+      "NSW - Sydney - Outer West and Blue Mountains": [
+        29,
+        195,
+        43,
+        44,
+        25,
+        31,
+        2,
+        340
+      ],
+      "NSW - Sydney - Parramatta": [
+        30,
+        248,
+        33,
+        12,
+        14,
+        39,
+        0,
+        346
+      ],
+      "NSW - Sydney - Ryde": [
+        31,
+        91,
+        31,
+        4,
+        14,
+        24,
+        1,
+        165
+      ],
+      "NSW - Sydney - South West": [
+        32,
+        123,
+        33,
+        14,
+        18,
+        21,
+        0,
+        209
+      ],
+      "NSW - Sydney - Sutherland": [
+        33,
+        60,
+        18,
+        9,
+        10,
+        20,
+        4,
+        121
+      ],
+      "NT": [
+        34,
+        28,
+        74,
+        22,
+        3,
+        7,
+        0,
+        134
+      ],
+      "NT - Darwin": [
+        35,
+        22,
+        62,
+        14,
+        2,
+        6,
+        0,
+        106
+      ],
+      "NT - Northern Territory - Outback": [
+        36,
+        6,
+        12,
+        8,
+        1,
+        1,
+        0,
+        28
+      ],
+      "QLD": [
+        37,
+        1405,
+        858,
+        547,
+        104,
+        39,
+        21,
+        2974
+      ],
+      "QLD - Brisbane - East": [
+        38,
+        76,
+        68,
+        30,
+        1,
+        1,
+        0,
+        176
+      ],
+      "QLD - Brisbane - North": [
+        39,
+        61,
+        22,
+        22,
+        4,
+        4,
+        0,
+        113
+      ],
+      "QLD - Brisbane - South": [
+        40,
+        69,
+        10,
+        25,
+        2,
+        5,
+        2,
+        113
+      ],
+      "QLD - Brisbane - West": [
+        41,
+        35,
+        15,
+        6,
+        3,
+        1,
+        2,
+        62
+      ],
+      "QLD - Brisbane Inner City": [
+        42,
+        81,
+        3,
+        3,
+        1,
+        1,
+        0,
+        89
+      ],
+      "QLD - Cairns": [
+        43,
+        89,
+        25,
+        38,
+        7,
+        0,
+        1,
+        160
+      ],
+      "QLD - Central Queensland": [
+        44,
+        49,
+        26,
+        10,
+        10,
+        1,
+        2,
+        98
+      ],
+      "QLD - Darling Downs - Maranoa": [
+        45,
+        6,
+        14,
+        5,
+        1,
+        1,
+        1,
+        28
+      ],
+      "QLD - Gold Coast": [
+        46,
+        219,
+        37,
+        45,
+        3,
+        2,
+        2,
+        308
+      ],
+      "QLD - Ipswich": [
+        47,
+        104,
+        124,
+        79,
+        9,
+        0,
+        1,
+        317
+      ],
+      "QLD - Logan - Beaudesert": [
+        48,
+        162,
+        98,
+        60,
+        9,
+        1,
+        0,
+        330
+      ],
+      "QLD - Mackay - Isaac - Whitsunday": [
+        49,
+        28,
+        39,
+        6,
+        7,
+        1,
+        0,
+        81
+      ],
+      "QLD - Moreton Bay - North": [
+        50,
+        70,
+        76,
+        51,
+        9,
+        7,
+        1,
+        214
+      ],
+      "QLD - Moreton Bay - South": [
+        51,
+        59,
+        32,
+        13,
+        5,
+        2,
+        0,
+        111
+      ],
+      "QLD - Queensland - Outback": [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "QLD - Sunshine Coast": [
+        53,
+        79,
+        32,
+        30,
+        5,
+        4,
+        1,
+        151
+      ],
+      "QLD - Toowoomba": [
+        54,
+        58,
+        72,
+        27,
+        11,
+        2,
+        4,
+        174
+      ],
+      "QLD - Townsville": [
+        55,
+        76,
+        74,
+        41,
+        9,
+        2,
+        2,
+        204
+      ],
+      "QLD - Wide Bay": [
+        56,
+        84,
+        91,
+        56,
+        8,
+        4,
+        2,
+        245
+      ],
+      "SA": [
+        57,
+        516,
+        877,
+        349,
+        116,
+        73,
+        4,
+        1935
+      ],
+      "SA - Adelaide - Central and Hills": [
+        58,
+        127,
+        63,
+        31,
+        16,
+        6,
+        1,
+        244
+      ],
+      "SA - Adelaide - North": [
+        59,
+        141,
+        362,
+        155,
+        42,
+        24,
+        1,
+        725
+      ],
+      "SA - Adelaide - South": [
+        60,
+        134,
+        215,
+        69,
+        26,
+        33,
+        1,
+        478
+      ],
+      "SA - Adelaide - West": [
+        61,
+        84,
+        120,
+        47,
+        13,
+        8,
+        0,
+        272
+      ],
+      "SA - Barossa - Yorke - Mid North": [
+        62,
+        0,
+        13,
+        4,
+        6,
+        0,
+        1,
+        24
+      ],
+      "SA - South Australia - Outback": [
+        63,
+        8,
+        16,
+        2,
+        3,
+        1,
+        0,
+        30
+      ],
+      "SA - South Australia - South East": [
+        64,
+        22,
+        88,
+        41,
+        10,
+        1,
+        0,
+        162
+      ],
+      "TAS": [
+        65,
+        56,
+        103,
+        12,
+        12,
+        0,
+        3,
+        186
+      ],
+      "TAS - Hobart": [
+        66,
+        9,
+        69,
+        7,
+        1,
+        0,
+        0,
+        86
+      ],
+      "TAS - Launceston and North East": [
+        67,
+        23,
+        23,
+        5,
+        8,
+        0,
+        2,
+        61
+      ],
+      "TAS - South East": [
+        68,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "TAS - West and North West": [
+        69,
+        24,
+        11,
+        0,
+        3,
+        0,
+        1,
+        39
+      ],
+      "VIC": [
+        70,
+        1468,
+        1378,
+        680,
+        182,
+        592,
+        72,
+        4372
+      ],
+      "VIC - Ballarat": [
+        71,
+        118,
+        115,
+        33,
+        6,
+        20,
+        2,
+        294
+      ],
+      "VIC - Bendigo": [
+        72,
+        38,
+        20,
+        18,
+        8,
+        14,
+        0,
+        98
+      ],
+      "VIC - Geelong": [
+        73,
+        99,
+        148,
+        38,
+        7,
+        28,
+        2,
+        322
+      ],
+      "VIC - Hume": [
+        74,
+        10,
+        28,
+        12,
+        3,
+        16,
+        1,
+        70
+      ],
+      "VIC - Latrobe - Gippsland": [
+        75,
+        43,
+        38,
+        18,
+        3,
+        23,
+        7,
+        132
+      ],
+      "VIC - Melbourne - Inner": [
+        76,
+        235,
+        44,
+        13,
+        5,
+        16,
+        6,
+        319
+      ],
+      "VIC - Melbourne - Inner East": [
+        77,
+        63,
+        8,
+        6,
+        13,
+        53,
+        9,
+        152
+      ],
+      "VIC - Melbourne - Inner South": [
+        78,
+        138,
+        41,
+        30,
+        10,
+        49,
+        9,
+        277
+      ],
+      "VIC - Melbourne - North East": [
+        79,
+        110,
+        148,
+        79,
+        17,
+        80,
+        4,
+        438
+      ],
+      "VIC - Melbourne - North West": [
+        80,
+        23,
+        68,
+        33,
+        7,
+        25,
+        3,
+        159
+      ],
+      "VIC - Melbourne - Outer East": [
+        81,
+        49,
+        29,
+        45,
+        29,
+        66,
+        3,
+        221
+      ],
+      "VIC - Melbourne - South East": [
+        82,
+        178,
+        215,
+        116,
+        24,
+        60,
+        5,
+        598
+      ],
+      "VIC - Melbourne - West": [
+        83,
+        221,
+        381,
+        153,
+        14,
+        42,
+        7,
+        818
+      ],
+      "VIC - Mornington Peninsula": [
+        84,
+        64,
+        30,
+        31,
+        13,
+        30,
+        4,
+        172
+      ],
+      "VIC - North West": [
+        85,
+        26,
+        41,
+        27,
+        11,
+        31,
+        6,
+        142
+      ],
+      "VIC - Shepparton": [
+        86,
+        29,
+        5,
+        14,
+        5,
+        15,
+        3,
+        71
+      ],
+      "VIC - Warrnambool and South West": [
+        87,
+        24,
+        19,
+        14,
+        7,
+        24,
+        1,
+        89
+      ],
+      "WA": [
+        88,
+        588,
+        425,
+        293,
+        22,
+        6,
+        1,
+        1335
+      ],
+      "WA - Bunbury": [
+        89,
+        5,
+        35,
+        9,
+        0,
+        0,
+        0,
+        49
+      ],
+      "WA - Mandurah": [
+        90,
+        53,
+        32,
+        31,
+        1,
+        0,
+        0,
+        117
+      ],
+      "WA - Perth - Inner": [
+        91,
+        42,
+        11,
+        1,
+        0,
+        0,
+        0,
+        54
+      ],
+      "WA - Perth - North East": [
+        92,
+        88,
+        55,
+        41,
+        3,
+        2,
+        1,
+        190
+      ],
+      "WA - Perth - North West": [
+        93,
+        82,
+        67,
+        47,
+        10,
+        2,
+        0,
+        208
+      ],
+      "WA - Perth - South East": [
+        94,
+        173,
+        121,
+        102,
+        6,
+        2,
+        0,
+        404
+      ],
+      "WA - Perth - South West": [
+        95,
+        137,
+        96,
+        54,
+        2,
+        0,
+        0,
+        289
+      ],
+      "WA - Western Australia - Outback (North)": [
+        96,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "WA - Western Australia - Outback (South)": [
+        97,
+        5,
+        5,
+        7,
+        0,
+        0,
+        0,
+        17
+      ],
+      "WA - Western Australia - Wheat Belt": [
+        98,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "AU": [
+        99,
+        5863,
+        4232,
+        2250,
+        739,
+        1305,
+        148,
+        14537
+      ]
+    },
+    "8": {
+      "ACT": [
+        3,
+        1,
+        33,
+        1,
+        8,
+        12,
+        55
+      ],
+      "ACT - Australian Capital Territory": [
+        4,
+        1,
+        33,
+        1,
+        8,
+        12,
+        55
+      ],
+      "NSW": [
+        5,
+        163,
+        813,
+        181,
+        54,
+        47,
+        1258
+      ],
+      "NSW - Capital Region": [
+        6,
+        0,
+        3,
+        4,
+        2,
+        0,
+        9
+      ],
+      "NSW - Central Coast": [
+        7,
+        3,
+        46,
+        2,
+        0,
+        15,
+        66
+      ],
+      "NSW - Central West": [
+        8,
+        1,
+        5,
+        9,
+        0,
+        0,
+        15
+      ],
+      "NSW - Coffs Harbour - Grafton": [
+        9,
+        10,
+        0,
+        1,
+        9,
+        0,
+        20
+      ],
+      "NSW - Far West and Orana": [
+        10,
+        2,
+        11,
+        7,
+        6,
+        2,
+        28
+      ],
+      "NSW - Hunter Valley exc Newcastle": [
+        11,
+        6,
+        28,
+        30,
+        7,
+        1,
+        72
+      ],
+      "NSW - Illawarra": [
+        12,
+        28,
+        37,
+        2,
+        0,
+        0,
+        67
+      ],
+      "NSW - Mid North Coast": [
+        13,
+        0,
+        14,
+        2,
+        3,
+        0,
+        19
+      ],
+      "NSW - Murray": [
+        14,
+        0,
+        15,
+        4,
+        0,
+        3,
+        22
+      ],
+      "NSW - New England and North West": [
+        15,
+        8,
+        23,
+        4,
+        8,
+        1,
+        44
+      ],
+      "NSW - Newcastle and Lake Macquarie": [
+        16,
+        1,
+        63,
+        5,
+        0,
+        7,
+        76
+      ],
+      "NSW - Richmond - Tweed": [
+        17,
+        3,
+        21,
+        1,
+        1,
+        0,
+        26
+      ],
+      "NSW - Riverina": [
+        18,
+        3,
+        2,
+        13,
+        3,
+        0,
+        21
+      ],
+      "NSW - Southern Highlands and Shoalhaven": [
+        19,
+        3,
+        33,
+        3,
+        1,
+        0,
+        40
+      ],
+      "NSW - Sydney - Baulkham Hills and Hawkesbury": [
+        20,
+        0,
+        15,
+        3,
+        0,
+        3,
+        21
+      ],
+      "NSW - Sydney - Blacktown": [
+        21,
+        9,
+        123,
+        8,
+        0,
+        0,
+        140
+      ],
+      "NSW - Sydney - City and Inner South": [
+        22,
+        0,
+        4,
+        7,
+        0,
+        3,
+        14
+      ],
+      "NSW - Sydney - Eastern Suburbs": [
+        23,
+        0,
+        3,
+        0,
+        0,
+        0,
+        3
+      ],
+      "NSW - Sydney - Inner South West": [
+        24,
+        0,
+        38,
+        1,
+        0,
+        2,
+        41
+      ],
+      "NSW - Sydney - Inner West": [
+        25,
+        14,
+        0,
+        0,
+        0,
+        0,
+        14
+      ],
+      "NSW - Sydney - North Sydney and Hornsby": [
+        26,
+        0,
+        9,
+        1,
+        0,
+        2,
+        12
+      ],
+      "NSW - Sydney - Northern Beaches": [
+        27,
+        5,
+        16,
+        6,
+        0,
+        0,
+        27
+      ],
+      "NSW - Sydney - Outer South West": [
+        28,
+        8,
+        39,
+        10,
+        0,
+        1,
+        58
+      ],
+      "NSW - Sydney - Outer West and Blue Mountains": [
+        29,
+        13,
+        70,
+        7,
+        0,
+        0,
+        90
+      ],
+      "NSW - Sydney - Parramatta": [
+        30,
+        14,
+        126,
+        33,
+        1,
+        7,
+        181
+      ],
+      "NSW - Sydney - Ryde": [
+        31,
+        0,
+        8,
+        6,
+        0,
+        0,
+        14
+      ],
+      "NSW - Sydney - South West": [
+        32,
+        32,
+        57,
+        5,
+        13,
+        0,
+        107
+      ],
+      "NSW - Sydney - Sutherland": [
+        33,
+        0,
+        4,
+        7,
+        0,
+        0,
+        11
+      ],
+      "NT": [
+        34,
+        8,
+        86,
+        10,
+        6,
+        0,
+        110
+      ],
+      "NT - Darwin": [
+        35,
+        8,
+        67,
+        10,
+        5,
+        0,
+        90
+      ],
+      "NT - Northern Territory - Outback": [
+        36,
+        0,
+        19,
+        0,
+        1,
+        0,
+        20
+      ],
+      "QLD": [
+        37,
+        78,
+        471,
+        143,
+        20,
+        67,
+        779
+      ],
+      "QLD - Brisbane - East": [
+        38,
+        8,
+        58,
+        1,
+        3,
+        6,
+        76
+      ],
+      "QLD - Brisbane - North": [
+        39,
+        2,
+        46,
+        4,
+        0,
+        2,
+        54
+      ],
+      "QLD - Brisbane - South": [
+        40,
+        0,
+        25,
+        0,
+        0,
+        6,
+        31
+      ],
+      "QLD - Brisbane - West": [
+        41,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "QLD - Brisbane Inner City": [
+        42,
+        1,
+        20,
+        1,
+        0,
+        2,
+        24
+      ],
+      "QLD - Cairns": [
+        43,
+        6,
+        24,
+        33,
+        0,
+        3,
+        66
+      ],
+      "QLD - Central Queensland": [
+        44,
+        1,
+        35,
+        10,
+        1,
+        4,
+        51
+      ],
+      "QLD - Darling Downs - Maranoa": [
+        45,
+        8,
+        2,
+        0,
+        0,
+        0,
+        10
+      ],
+      "QLD - Gold Coast": [
+        46,
+        1,
+        58,
+        11,
+        3,
+        3,
+        76
+      ],
+      "QLD - Ipswich": [
+        47,
+        6,
+        36,
+        22,
+        2,
+        9,
+        75
+      ],
+      "QLD - Logan - Beaudesert": [
+        48,
+        6,
+        26,
+        23,
+        3,
+        3,
+        61
+      ],
+      "QLD - Mackay - Isaac - Whitsunday": [
+        49,
+        0,
+        40,
+        5,
+        0,
+        1,
+        46
+      ],
+      "QLD - Moreton Bay - North": [
+        50,
+        11,
+        14,
+        16,
+        5,
+        2,
+        48
+      ],
+      "QLD - Moreton Bay - South": [
+        51,
+        1,
+        4,
+        1,
+        0,
+        1,
+        7
+      ],
+      "QLD - Queensland - Outback": [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "QLD - Sunshine Coast": [
+        53,
+        3,
+        26,
+        2,
+        2,
+        7,
+        40
+      ],
+      "QLD - Toowoomba": [
+        54,
+        5,
+        26,
+        6,
+        0,
+        15,
+        52
+      ],
+      "QLD - Townsville": [
+        55,
+        2,
+        5,
+        4,
+        0,
+        0,
+        11
+      ],
+      "QLD - Wide Bay": [
+        56,
+        17,
+        26,
+        4,
+        1,
+        3,
+        51
+      ],
+      "SA": [
+        57,
+        126,
+        389,
+        86,
+        32,
+        79,
+        712
+      ],
+      "SA - Adelaide - Central and Hills": [
+        58,
+        27,
+        26,
+        5,
+        1,
+        15,
+        74
+      ],
+      "SA - Adelaide - North": [
+        59,
+        25,
+        142,
+        41,
+        15,
+        15,
+        238
+      ],
+      "SA - Adelaide - South": [
+        60,
+        15,
+        105,
+        27,
+        6,
+        22,
+        175
+      ],
+      "SA - Adelaide - West": [
+        61,
+        52,
+        34,
+        3,
+        9,
+        20,
+        118
+      ],
+      "SA - Barossa - Yorke - Mid North": [
+        62,
+        0,
+        20,
+        0,
+        0,
+        0,
+        20
+      ],
+      "SA - South Australia - Outback": [
+        63,
+        3,
+        13,
+        3,
+        0,
+        0,
+        19
+      ],
+      "SA - South Australia - South East": [
+        64,
+        4,
+        49,
+        7,
+        1,
+        7,
+        68
+      ],
+      "TAS": [
+        65,
+        0,
+        101,
+        10,
+        4,
+        17,
+        132
+      ],
+      "TAS - Hobart": [
+        66,
+        0,
+        78,
+        3,
+        0,
+        0,
+        81
+      ],
+      "TAS - Launceston and North East": [
+        67,
+        0,
+        13,
+        6,
+        4,
+        12,
+        35
+      ],
+      "TAS - South East": [
+        68,
+        0,
+        8,
+        0,
+        0,
+        1,
+        9
+      ],
+      "TAS - West and North West": [
+        69,
+        0,
+        2,
+        1,
+        0,
+        4,
+        7
+      ],
+      "VIC": [
+        70,
+        148,
+        1268,
+        289,
+        31,
+        66,
+        1802
+      ],
+      "VIC - Ballarat": [
+        71,
+        13,
+        42,
+        39,
+        0,
+        1,
+        95
+      ],
+      "VIC - Bendigo": [
+        72,
+        11,
+        27,
+        26,
+        0,
+        12,
+        76
+      ],
+      "VIC - Geelong": [
+        73,
+        3,
+        92,
+        23,
+        0,
+        4,
+        122
+      ],
+      "VIC - Hume": [
+        74,
+        0,
+        8,
+        0,
+        0,
+        3,
+        11
+      ],
+      "VIC - Latrobe - Gippsland": [
+        75,
+        5,
+        43,
+        11,
+        1,
+        4,
+        64
+      ],
+      "VIC - Melbourne - Inner": [
+        76,
+        7,
+        143,
+        0,
+        4,
+        4,
+        158
+      ],
+      "VIC - Melbourne - Inner East": [
+        77,
+        9,
+        50,
+        1,
+        10,
+        4,
+        74
+      ],
+      "VIC - Melbourne - Inner South": [
+        78,
+        3,
+        124,
+        0,
+        2,
+        5,
+        134
+      ],
+      "VIC - Melbourne - North East": [
+        79,
+        13,
+        84,
+        25,
+        0,
+        14,
+        136
+      ],
+      "VIC - Melbourne - North West": [
+        80,
+        2,
+        39,
+        9,
+        0,
+        0,
+        50
+      ],
+      "VIC - Melbourne - Outer East": [
+        81,
+        2,
+        91,
+        4,
+        5,
+        2,
+        104
+      ],
+      "VIC - Melbourne - South East": [
+        82,
+        35,
+        196,
+        33,
+        3,
+        0,
+        267
+      ],
+      "VIC - Melbourne - West": [
+        83,
+        30,
+        218,
+        72,
+        4,
+        3,
+        327
+      ],
+      "VIC - Mornington Peninsula": [
+        84,
+        0,
+        61,
+        13,
+        0,
+        3,
+        77
+      ],
+      "VIC - North West": [
+        85,
+        5,
+        11,
+        20,
+        0,
+        6,
+        42
+      ],
+      "VIC - Shepparton": [
+        86,
+        9,
+        17,
+        4,
+        0,
+        0,
+        30
+      ],
+      "VIC - Warrnambool and South West": [
+        87,
+        1,
+        22,
+        9,
+        2,
+        1,
+        35
+      ],
+      "WA": [
+        88,
+        36,
+        384,
+        62,
+        25,
+        19,
+        526
+      ],
+      "WA - Bunbury": [
+        89,
+        0,
+        18,
+        0,
+        3,
+        0,
+        21
+      ],
+      "WA - Mandurah": [
+        90,
+        1,
+        36,
+        7,
+        0,
+        0,
+        44
+      ],
+      "WA - Perth - Inner": [
+        91,
+        0,
+        33,
+        1,
+        0,
+        2,
+        36
+      ],
+      "WA - Perth - North East": [
+        92,
+        5,
+        21,
+        12,
+        6,
+        12,
+        56
+      ],
+      "WA - Perth - North West": [
+        93,
+        5,
+        72,
+        14,
+        3,
+        3,
+        97
+      ],
+      "WA - Perth - South East": [
+        94,
+        18,
+        111,
+        11,
+        8,
+        0,
+        148
+      ],
+      "WA - Perth - South West": [
+        95,
+        4,
+        90,
+        17,
+        4,
+        2,
+        117
+      ],
+      "WA - Western Australia - Outback (North)": [
+        96,
+        0,
+        2,
+        0,
+        1,
+        0,
+        3
+      ],
+      "WA - Western Australia - Outback (South)": [
+        97,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "WA - Western Australia - Wheat Belt": [
+        98,
+        3,
+        1,
+        0,
+        0,
+        0,
+        4
+      ],
+      "AU": [
+        99,
+        560,
+        3545,
+        782,
+        180,
+        307,
+        5374
+      ]
+    },
+    "9": {
+      "ACT": [
+        3,
+        146,
+        205,
+        351
+      ],
+      "ACT - Australian Capital Territory": [
+        4,
+        146,
+        205,
+        351
+      ],
+      "ACT - Other": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "NSW": [
+        6,
+        5267,
+        2789,
+        8056
+      ],
+      "NSW - Capital Region": [
+        7,
+        104,
+        65,
+        169
+      ],
+      "NSW - Central Coast": [
+        8,
+        302,
+        138,
+        440
+      ],
+      "NSW - Central West": [
+        9,
+        187,
+        94,
+        281
+      ],
+      "NSW - Coffs Harbour - Grafton": [
+        10,
+        77,
+        74,
+        151
+      ],
+      "NSW - Far West and Orana": [
+        11,
+        111,
+        58,
+        169
+      ],
+      "NSW - Hunter Valley exc Newcastle": [
+        12,
+        160,
+        104,
+        264
+      ],
+      "NSW - Illawarra": [
+        13,
+        248,
+        120,
+        368
+      ],
+      "NSW - Mid North Coast": [
+        14,
+        148,
+        100,
+        248
+      ],
+      "NSW - Murray": [
+        15,
+        132,
+        57,
+        189
+      ],
+      "NSW - New England and North West": [
+        16,
+        108,
+        57,
+        165
+      ],
+      "NSW - Newcastle and Lake Macquarie": [
+        17,
+        410,
+        158,
+        568
+      ],
+      "NSW - Richmond - Tweed": [
+        18,
+        157,
+        125,
+        282
+      ],
+      "NSW - Riverina": [
+        19,
+        113,
+        71,
+        184
+      ],
+      "NSW - Southern Highlands and Shoalhaven": [
+        20,
+        89,
+        73,
+        162
+      ],
+      "NSW - Sydney - Baulkham Hills and Hawkesbury": [
+        21,
+        206,
+        41,
+        247
+      ],
+      "NSW - Sydney - Blacktown": [
+        22,
+        316,
+        154,
+        470
+      ],
+      "NSW - Sydney - City and Inner South": [
+        23,
+        75,
+        65,
+        140
+      ],
+      "NSW - Sydney - Eastern Suburbs": [
+        24,
+        44,
+        44,
+        88
+      ],
+      "NSW - Sydney - Inner South West": [
+        25,
+        270,
+        188,
+        458
+      ],
+      "NSW - Sydney - Inner West": [
+        26,
+        96,
+        80,
+        176
+      ],
+      "NSW - Sydney - North Sydney and Hornsby": [
+        27,
+        126,
+        102,
+        228
+      ],
+      "NSW - Sydney - Northern Beaches": [
+        28,
+        187,
+        62,
+        249
+      ],
+      "NSW - Sydney - Outer South West": [
+        29,
+        162,
+        121,
+        283
+      ],
+      "NSW - Sydney - Outer West and Blue Mountains": [
+        30,
+        388,
+        138,
+        526
+      ],
+      "NSW - Sydney - Parramatta": [
+        31,
+        386,
+        160,
+        546
+      ],
+      "NSW - Sydney - Ryde": [
+        32,
+        265,
+        64,
+        329
+      ],
+      "NSW - Sydney - South West": [
+        33,
+        210,
+        203,
+        413
+      ],
+      "NSW - Sydney - Sutherland": [
+        34,
+        190,
+        73,
+        263
+      ],
+      "NSW - Other": [
+        35,
+        0,
+        0,
+        0
+      ],
+      "NT": [
+        36,
+        130,
+        182,
+        312
+      ],
+      "NT - Darwin": [
+        37,
+        101,
+        87,
+        188
+      ],
+      "NT - Northern Territory - Outback": [
+        38,
+        29,
+        95,
+        124
+      ],
+      "NT - Other": [
+        39,
+        0,
+        0,
+        0
+      ],
+      "QLD": [
+        40,
+        2938,
+        1636,
+        4574
+      ],
+      "QLD - Brisbane - East": [
+        41,
+        168,
+        70,
+        238
+      ],
+      "QLD - Brisbane - North": [
+        42,
+        134,
+        86,
+        220
+      ],
+      "QLD - Brisbane - South": [
+        43,
+        135,
+        97,
+        232
+      ],
+      "QLD - Brisbane - West": [
+        44,
+        82,
+        40,
+        122
+      ],
+      "QLD - Brisbane Inner City": [
+        45,
+        87,
+        39,
+        126
+      ],
+      "QLD - Cairns": [
+        46,
+        146,
+        83,
+        229
+      ],
+      "QLD - Central Queensland": [
+        47,
+        99,
+        83,
+        182
+      ],
+      "QLD - Darling Downs - Maranoa": [
+        48,
+        28,
+        30,
+        58
+      ],
+      "QLD - Gold Coast": [
+        49,
+        335,
+        177,
+        512
+      ],
+      "QLD - Ipswich": [
+        50,
+        278,
+        202,
+        480
+      ],
+      "QLD - Logan - Beaudesert": [
+        51,
+        259,
+        111,
+        370
+      ],
+      "QLD - Mackay - Isaac - Whitsunday": [
+        52,
+        76,
+        22,
+        98
+      ],
+      "QLD - Moreton Bay - North": [
+        53,
+        258,
+        117,
+        375
+      ],
+      "QLD - Moreton Bay - South": [
+        54,
+        93,
+        51,
+        144
+      ],
+      "QLD - Queensland - Outback": [
+        55,
+        0,
+        19,
+        19
+      ],
+      "QLD - Sunshine Coast": [
+        56,
+        197,
+        122,
+        319
+      ],
+      "QLD - Toowoomba": [
+        57,
+        183,
+        98,
+        281
+      ],
+      "QLD - Townsville": [
+        58,
+        141,
+        86,
+        227
+      ],
+      "QLD - Wide Bay": [
+        59,
+        239,
+        103,
+        342
+      ],
+      "QLD - Other": [
+        60,
+        0,
+        0,
+        0
+      ],
+      "SA": [
+        61,
+        1704,
+        838,
+        2542
+      ],
+      "SA - Adelaide - Central and Hills": [
+        62,
+        236,
+        103,
+        339
+      ],
+      "SA - Adelaide - North": [
+        63,
+        622,
+        261,
+        883
+      ],
+      "SA - Adelaide - South": [
+        64,
+        475,
+        226,
+        701
+      ],
+      "SA - Adelaide - West": [
+        65,
+        209,
+        103,
+        312
+      ],
+      "SA - Barossa - Yorke - Mid North": [
+        66,
+        25,
+        31,
+        56
+      ],
+      "SA - South Australia - Outback": [
+        67,
+        19,
+        31,
+        50
+      ],
+      "SA - South Australia - South East": [
+        68,
+        118,
+        83,
+        201
+      ],
+      "SA - Other": [
+        69,
+        0,
+        0,
+        0
+      ],
+      "TAS": [
+        70,
+        159,
+        356,
+        515
+      ],
+      "TAS - Hobart": [
+        71,
+        47,
+        179,
+        226
+      ],
+      "TAS - Launceston and North East": [
+        72,
+        70,
+        91,
+        161
+      ],
+      "TAS - South East": [
+        73,
+        0,
+        6,
+        6
+      ],
+      "TAS - West and North West": [
+        74,
+        42,
+        80,
+        122
+      ],
+      "TAS - Other": [
+        75,
+        0,
+        0,
+        0
+      ],
+      "VIC": [
+        76,
+        5648,
+        1705,
+        7353
+      ],
+      "VIC - Ballarat": [
+        77,
+        280,
+        49,
+        329
+      ],
+      "VIC - Bendigo": [
+        78,
+        149,
+        60,
+        209
+      ],
+      "VIC - Geelong": [
+        79,
+        380,
+        74,
+        454
+      ],
+      "VIC - Hume": [
+        80,
+        131,
+        54,
+        185
+      ],
+      "VIC - Latrobe - Gippsland": [
+        81,
+        198,
+        96,
+        294
+      ],
+      "VIC - Melbourne - Inner": [
+        82,
+        271,
+        106,
+        377
+      ],
+      "VIC - Melbourne - Inner East": [
+        83,
+        353,
+        75,
+        428
+      ],
+      "VIC - Melbourne - Inner South": [
+        84,
+        400,
+        84,
+        484
+      ],
+      "VIC - Melbourne - North East": [
+        85,
+        615,
+        157,
+        772
+      ],
+      "VIC - Melbourne - North West": [
+        86,
+        223,
+        108,
+        331
+      ],
+      "VIC - Melbourne - Outer East": [
+        87,
+        495,
+        155,
+        650
+      ],
+      "VIC - Melbourne - South East": [
+        88,
+        703,
+        246,
+        949
+      ],
+      "VIC - Melbourne - West": [
+        89,
+        626,
+        190,
+        816
+      ],
+      "VIC - Mornington Peninsula": [
+        90,
+        279,
+        86,
+        365
+      ],
+      "VIC - North West": [
+        91,
+        230,
+        42,
+        272
+      ],
+      "VIC - Shepparton": [
+        92,
+        124,
+        75,
+        199
+      ],
+      "VIC - Warrnambool and South West": [
+        93,
+        191,
+        48,
+        239
+      ],
+      "VIC - Other": [
+        94,
+        0,
+        0,
+        0
+      ],
+      "WA": [
+        95,
+        904,
+        977,
+        1881
+      ],
+      "WA - Bunbury": [
+        96,
+        33,
+        49,
+        82
+      ],
+      "WA - Mandurah": [
+        97,
+        49,
+        41,
+        90
+      ],
+      "WA - Perth - Inner": [
+        98,
+        33,
+        51,
+        84
+      ],
+      "WA - Perth - North East": [
+        99,
+        115,
+        172,
+        287
+      ],
+      "WA - Perth - North West": [
+        100,
+        210,
+        221,
+        431
+      ],
+      "WA - Perth - South East": [
+        101,
+        267,
+        217,
+        484
+      ],
+      "WA - Perth - South West": [
+        102,
+        168,
+        111,
+        279
+      ],
+      "WA - Western Australia - Outback (North)": [
+        103,
+        1,
+        36,
+        37
+      ],
+      "WA - Western Australia - Outback (South)": [
+        104,
+        23,
+        43,
+        66
+      ],
+      "WA - Western Australia - Wheat Belt": [
+        105,
+        5,
+        36,
+        41
+      ],
+      "WA - Other": [
+        106,
+        0,
+        0,
+        0
+      ],
+      "Missing": [
+        107,
+        0,
+        0,
+        0
+      ],
+      "AU": [
+        108,
+        16896,
+        8688,
+        25584
+      ]
+    },
+    "10": {
+      "ACT": [
+        3,
+        85,
+        75,
+        14,
+        83,
+        94,
+        351
+      ],
+      "ACT - Australian Capital Territory": [
+        4,
+        85,
+        75,
+        14,
+        83,
+        94,
+        351
+      ],
+      "NSW": [
+        5,
+        2408,
+        1406,
+        453,
+        1868,
+        1921,
+        8056
+      ],
+      "NSW - Capital Region": [
+        6,
+        60,
+        16,
+        3,
+        35,
+        55,
+        169
+      ],
+      "NSW - Central Coast": [
+        7,
+        133,
+        97,
+        18,
+        102,
+        90,
+        440
+      ],
+      "NSW - Central West": [
+        8,
+        87,
+        40,
+        18,
+        54,
+        82,
+        281
+      ],
+      "NSW - Coffs Harbour - Grafton": [
+        9,
+        55,
+        16,
+        9,
+        38,
+        33,
+        151
+      ],
+      "NSW - Far West and Orana": [
+        10,
+        55,
+        22,
+        5,
+        33,
+        54,
+        169
+      ],
+      "NSW - Hunter Valley exc Newcastle": [
+        11,
+        57,
+        50,
+        16,
+        61,
+        80,
+        264
+      ],
+      "NSW - Illawarra": [
+        12,
+        102,
+        86,
+        15,
+        103,
+        62,
+        368
+      ],
+      "NSW - Mid North Coast": [
+        13,
+        77,
+        27,
+        13,
+        59,
+        72,
+        248
+      ],
+      "NSW - Murray": [
+        14,
+        63,
+        35,
+        16,
+        42,
+        33,
+        189
+      ],
+      "NSW - New England and North West": [
+        15,
+        51,
+        22,
+        6,
+        51,
+        35,
+        165
+      ],
+      "NSW - Newcastle and Lake Macquarie": [
+        16,
+        126,
+        121,
+        43,
+        113,
+        165,
+        568
+      ],
+      "NSW - Richmond - Tweed": [
+        17,
+        88,
+        44,
+        17,
+        70,
+        63,
+        282
+      ],
+      "NSW - Riverina": [
+        18,
+        55,
+        32,
+        8,
+        38,
+        51,
+        184
+      ],
+      "NSW - Southern Highlands and Shoalhaven": [
+        19,
+        65,
+        29,
+        12,
+        31,
+        25,
+        162
+      ],
+      "NSW - Sydney - Baulkham Hills and Hawkesbury": [
+        20,
+        78,
+        31,
+        7,
+        48,
+        83,
+        247
+      ],
+      "NSW - Sydney - Blacktown": [
+        21,
+        125,
+        58,
+        31,
+        110,
+        146,
+        470
+      ],
+      "NSW - Sydney - City and Inner South": [
+        22,
+        37,
+        16,
+        9,
+        47,
+        31,
+        140
+      ],
+      "NSW - Sydney - Eastern Suburbs": [
+        23,
+        30,
+        11,
+        8,
+        20,
+        19,
+        88
+      ],
+      "NSW - Sydney - Inner South West": [
+        24,
+        143,
+        82,
+        12,
+        130,
+        91,
+        458
+      ],
+      "NSW - Sydney - Inner West": [
+        25,
+        57,
+        29,
+        9,
+        39,
+        42,
+        176
+      ],
+      "NSW - Sydney - North Sydney and Hornsby": [
+        26,
+        75,
+        44,
+        20,
+        37,
+        52,
+        228
+      ],
+      "NSW - Sydney - Northern Beaches": [
+        27,
+        87,
+        53,
+        4,
+        50,
+        55,
+        249
+      ],
+      "NSW - Sydney - Outer South West": [
+        28,
+        90,
+        38,
+        28,
+        70,
+        57,
+        283
+      ],
+      "NSW - Sydney - Outer West and Blue Mountains": [
+        29,
+        146,
+        93,
+        22,
+        125,
+        140,
+        526
+      ],
+      "NSW - Sydney - Parramatta": [
+        30,
+        140,
+        132,
+        36,
+        136,
+        102,
+        546
+      ],
+      "NSW - Sydney - Ryde": [
+        31,
+        109,
+        58,
+        14,
+        52,
+        96,
+        329
+      ],
+      "NSW - Sydney - South West": [
+        32,
+        127,
+        80,
+        40,
+        120,
+        46,
+        413
+      ],
+      "NSW - Sydney - Sutherland": [
+        33,
+        90,
+        44,
+        14,
+        54,
+        61,
+        263
+      ],
+      "NSW - Other": [
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "NT": [
+        35,
+        75,
+        76,
+        24,
+        119,
+        18,
+        312
+      ],
+      "NT - Darwin": [
+        36,
+        50,
+        46,
+        17,
+        66,
+        9,
+        188
+      ],
+      "NT - Northern Territory - Outback": [
+        37,
+        25,
+        30,
+        7,
+        53,
+        9,
+        124
+      ],
+      "NT - Other": [
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "QLD": [
+        39,
+        1070,
+        1111,
+        349,
+        1582,
+        462,
+        4574
+      ],
+      "QLD - Brisbane - East": [
+        40,
+        56,
+        67,
+        11,
+        85,
+        19,
+        238
+      ],
+      "QLD - Brisbane - North": [
+        41,
+        71,
+        55,
+        13,
+        61,
+        20,
+        220
+      ],
+      "QLD - Brisbane - South": [
+        42,
+        55,
+        66,
+        11,
+        81,
+        19,
+        232
+      ],
+      "QLD - Brisbane - West": [
+        43,
+        11,
+        49,
+        3,
+        24,
+        35,
+        122
+      ],
+      "QLD - Brisbane Inner City": [
+        44,
+        13,
+        48,
+        2,
+        49,
+        14,
+        126
+      ],
+      "QLD - Cairns": [
+        45,
+        42,
+        56,
+        12,
+        101,
+        18,
+        229
+      ],
+      "QLD - Central Queensland": [
+        46,
+        45,
+        37,
+        10,
+        62,
+        28,
+        182
+      ],
+      "QLD - Darling Downs - Maranoa": [
+        47,
+        20,
+        8,
+        4,
+        23,
+        3,
+        58
+      ],
+      "QLD - Gold Coast": [
+        48,
+        96,
+        155,
+        24,
+        199,
+        38,
+        512
+      ],
+      "QLD - Ipswich": [
+        49,
+        139,
+        87,
+        65,
+        145,
+        44,
+        480
+      ],
+      "QLD - Logan - Beaudesert": [
+        50,
+        80,
+        79,
+        39,
+        137,
+        35,
+        370
+      ],
+      "QLD - Mackay - Isaac - Whitsunday": [
+        51,
+        16,
+        24,
+        6,
+        41,
+        11,
+        98
+      ],
+      "QLD - Moreton Bay - North": [
+        52,
+        90,
+        85,
+        43,
+        134,
+        23,
+        375
+      ],
+      "QLD - Moreton Bay - South": [
+        53,
+        27,
+        37,
+        15,
+        57,
+        8,
+        144
+      ],
+      "QLD - Queensland - Outback": [
+        54,
+        3,
+        2,
+        0,
+        14,
+        0,
+        19
+      ],
+      "QLD - Sunshine Coast": [
+        55,
+        67,
+        73,
+        27,
+        125,
+        27,
+        319
+      ],
+      "QLD - Toowoomba": [
+        56,
+        95,
+        61,
+        18,
+        67,
+        40,
+        281
+      ],
+      "QLD - Townsville": [
+        57,
+        55,
+        52,
+        15,
+        76,
+        29,
+        227
+      ],
+      "QLD - Wide Bay": [
+        58,
+        89,
+        70,
+        31,
+        101,
+        51,
+        342
+      ],
+      "QLD - Other": [
+        59,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "SA": [
+        60,
+        855,
+        467,
+        187,
+        647,
+        386,
+        2542
+      ],
+      "SA - Adelaide - Central and Hills": [
+        61,
+        97,
+        91,
+        14,
+        89,
+        48,
+        339
+      ],
+      "SA - Adelaide - North": [
+        62,
+        291,
+        161,
+        101,
+        215,
+        115,
+        883
+      ],
+      "SA - Adelaide - South": [
+        63,
+        261,
+        125,
+        46,
+        161,
+        108,
+        701
+      ],
+      "SA - Adelaide - West": [
+        64,
+        112,
+        51,
+        14,
+        91,
+        44,
+        312
+      ],
+      "SA - Barossa - Yorke - Mid North": [
+        65,
+        20,
+        6,
+        3,
+        15,
+        12,
+        56
+      ],
+      "SA - South Australia - Outback": [
+        66,
+        13,
+        7,
+        2,
+        17,
+        11,
+        50
+      ],
+      "SA - South Australia - South East": [
+        67,
+        61,
+        26,
+        7,
+        59,
+        48,
+        201
+      ],
+      "SA - Other": [
+        68,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "TAS": [
+        69,
+        177,
+        96,
+        34,
+        128,
+        80,
+        515
+      ],
+      "TAS - Hobart": [
+        70,
+        80,
+        39,
+        17,
+        43,
+        47,
+        226
+      ],
+      "TAS - Launceston and North East": [
+        71,
+        56,
+        34,
+        5,
+        50,
+        16,
+        161
+      ],
+      "TAS - South East": [
+        72,
+        2,
+        3,
+        1,
+        0,
+        0,
+        6
+      ],
+      "TAS - West and North West": [
+        73,
+        39,
+        20,
+        11,
+        35,
+        17,
+        122
+      ],
+      "TAS - Other": [
+        74,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "VIC": [
+        75,
+        2333,
+        1379,
+        583,
+        1469,
+        1589,
+        7353
+      ],
+      "VIC - Ballarat": [
+        76,
+        131,
+        56,
+        37,
+        49,
+        56,
+        329
+      ],
+      "VIC - Bendigo": [
+        77,
+        66,
+        46,
+        17,
+        44,
+        36,
+        209
+      ],
+      "VIC - Geelong": [
+        78,
+        154,
+        92,
+        50,
+        81,
+        77,
+        454
+      ],
+      "VIC - Hume": [
+        79,
+        59,
+        22,
+        11,
+        31,
+        62,
+        185
+      ],
+      "VIC - Latrobe - Gippsland": [
+        80,
+        113,
+        46,
+        23,
+        56,
+        56,
+        294
+      ],
+      "VIC - Melbourne - Inner": [
+        81,
+        85,
+        123,
+        17,
+        111,
+        41,
+        377
+      ],
+      "VIC - Melbourne - Inner East": [
+        82,
+        129,
+        74,
+        15,
+        76,
+        134,
+        428
+      ],
+      "VIC - Melbourne - Inner South": [
+        83,
+        151,
+        104,
+        15,
+        90,
+        124,
+        484
+      ],
+      "VIC - Melbourne - North East": [
+        84,
+        245,
+        133,
+        67,
+        152,
+        175,
+        772
+      ],
+      "VIC - Melbourne - North West": [
+        85,
+        98,
+        51,
+        24,
+        81,
+        77,
+        331
+      ],
+      "VIC - Melbourne - Outer East": [
+        86,
+        194,
+        109,
+        35,
+        119,
+        193,
+        650
+      ],
+      "VIC - Melbourne - South East": [
+        87,
+        278,
+        192,
+        109,
+        220,
+        150,
+        949
+      ],
+      "VIC - Melbourne - West": [
+        88,
+        200,
+        175,
+        115,
+        178,
+        148,
+        816
+      ],
+      "VIC - Mornington Peninsula": [
+        89,
+        134,
+        65,
+        17,
+        76,
+        73,
+        365
+      ],
+      "VIC - North West": [
+        90,
+        102,
+        22,
+        8,
+        44,
+        96,
+        272
+      ],
+      "VIC - Shepparton": [
+        91,
+        92,
+        32,
+        12,
+        27,
+        36,
+        199
+      ],
+      "VIC - Warrnambool and South West": [
+        92,
+        102,
+        37,
+        11,
+        34,
+        55,
+        239
+      ],
+      "VIC - Other": [
+        93,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "WA": [
+        94,
+        403,
+        526,
+        134,
+        617,
+        201,
+        1881
+      ],
+      "WA - Bunbury": [
+        95,
+        15,
+        28,
+        3,
+        31,
+        5,
+        82
+      ],
+      "WA - Mandurah": [
+        96,
+        21,
+        20,
+        5,
+        33,
+        11,
+        90
+      ],
+      "WA - Perth - Inner": [
+        97,
+        10,
+        33,
+        1,
+        35,
+        5,
+        84
+      ],
+      "WA - Perth - North East": [
+        98,
+        72,
+        63,
+        26,
+        74,
+        52,
+        287
+      ],
+      "WA - Perth - North West": [
+        99,
+        83,
+        133,
+        37,
+        124,
+        54,
+        431
+      ],
+      "WA - Perth - South East": [
+        100,
+        111,
+        133,
+        35,
+        157,
+        48,
+        484
+      ],
+      "WA - Perth - South West": [
+        101,
+        54,
+        75,
+        22,
+        107,
+        21,
+        279
+      ],
+      "WA - Western Australia - Outback (North)": [
+        102,
+        8,
+        7,
+        1,
+        20,
+        1,
+        37
+      ],
+      "WA - Western Australia - Outback (South)": [
+        103,
+        21,
+        21,
+        3,
+        21,
+        0,
+        66
+      ],
+      "WA - Western Australia - Wheat Belt": [
+        104,
+        8,
+        13,
+        1,
+        15,
+        4,
+        41
+      ],
+      "WA - Other": [
+        105,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Missing": [
+        106,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "AU": [
+        107,
+        7406,
+        5136,
+        1778,
+        6513,
+        4751,
+        25584
+      ]
+    }
+  },
+  "alerts": [
+    "P.3 date/header mismatch: Table P.3 Active providers of SDA supports by State/Territory in quarter 4, 2025-26, ['State/Territory', 'Providers']",
+    "ACT P.4 Total 213 -> 103",
+    "ACT P.9 Participants with SDA in use 214 -> 146",
+    "ACT P.9 Participants SDA eligible, not yet using SDA 140 -> 205",
+    "ACT P.5 Basic 31 -> 3",
+    "ACT P.5 Improved Liveability 59 -> 2",
+    "ACT P.5 Robust 17 -> 5",
+    "WA P.5 Robust 51 -> 62"
+  ],
+  "unavailable": {
+    "Table P.1:6": [
+      "<11",
+      "<20"
+    ],
+    "Table P.1:19": [
+      "<11",
+      "<11"
+    ],
+    "Table P.1:36": [
+      85,
+      "<30"
+    ],
+    "Table P.1:37": [
+      "<60",
+      39
+    ],
+    "Table P.1:38": [
+      "<11",
+      "<11"
+    ],
+    "Table P.1:42": [
+      "<80",
+      "<30"
+    ],
+    "Table P.1:53": [
+      "<11",
+      "<11"
+    ],
+    "Table P.1:56": [
+      "<11",
+      "<11"
+    ],
+    "Table P.1:62": [
+      "<11",
+      36
+    ],
+    "Table P.1:65": [
+      "<11",
+      30
+    ],
+    "Table P.1:67": [
+      0,
+      "<11"
+    ],
+    "Table P.1:73": [
+      "<11",
+      11
+    ],
+    "Table P.1:80": [
+      22,
+      "<30"
+    ],
+    "Table P.1:81": [
+      0,
+      "<11"
+    ],
+    "Table P.1:85": [
+      36,
+      "<80"
+    ],
+    "Table P.1:87": [
+      "<11",
+      "<11"
+    ],
+    "Table P.1:92": [
+      0,
+      "<11"
+    ],
+    "Table P.1:94": [
+      0,
+      "<11"
+    ],
+    "Table P.1:96": [
+      "<11",
+      "<11"
+    ],
+    "Table P.1:98": [
+      "<11",
+      "<11"
+    ],
+    "Table P.2:11": [
+      "n/a"
+    ],
+    "Table P.2:12": [
+      "n/a"
+    ]
+  },
+  "paid": null,
+  "paidStatus": "not_reported",
+  "fundingResidualAUD": 0
+}
