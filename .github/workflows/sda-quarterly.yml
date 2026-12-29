@@ -109,7 +109,7 @@ jobs:
           git commit -m "Refresh verified SDA data"
           git push origin "HEAD:refs/heads/$branch"
           cp data/sda/review.md "$RUNNER_TEMP/review.md"
-          printf '\n## Before merging\n- [ ] Ask ChatGPT to archive the original Supplement P and verify its SHA-256.\n- [ ] Review the source tables, editorial alerts and Vercel preview.\n' >> "$RUNNER_TEMP/review.md"
+          printf '\n## Before merging\n- [ ] Ask ChatGPT to archive the original Supplement P and verify its SHA-256.\n- [ ] Review the source tables, editorial alerts and site preview.\n' >> "$RUNNER_TEMP/review.md"
           pr=$(gh pr create --head "$branch" --base main --title "Quarterly SDA update $branch" --body-file "$RUNNER_TEMP/review.md")
           echo "url=$pr" >> "$GITHUB_OUTPUT"
           echo "[Review proposed changes]($pr)" >> "$GITHUB_STEP_SUMMARY"
