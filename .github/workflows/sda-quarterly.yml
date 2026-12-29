@@ -26,25 +26,37 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r scripts/sda/requirements.txt
-      - name: Check configuration without exposing credentials
+      - id: config
+        name: Check configuration without exposing credentials
         env:
           HAS_APP_ID: ${{ secrets.SDA_APP_ID != '' }}
           HAS_APP_KEY: ${{ secrets.SDA_APP_PRIVATE_KEY != '' }}
           HAS_ARCHIVE: ${{ secrets.SDA_ARCHIVE_SAS != '' }}
-          HAS_EMAIL: ${{ secrets.RESEND_API_KEY != '' }}
+          HAS_EMAIL: ${{ secrets.RESEND_API_KEY_2 != '' }}
           HAS_FROM: ${{ secrets.SDA_FROM != '' }}
           HAS_TO: ${{ secrets.SDA_TO != '' }}
         run: |
+          echo "app=$HAS_APP_ID-$HAS_APP_KEY" >> "$GITHUB_OUTPUT"
           {
             echo '### Configuration (presence only)'
             echo "- SDA_APP_ID present: $HAS_APP_ID"
             echo "- SDA_APP_PRIVATE_KEY present: $HAS_APP_KEY"
             echo "- SDA_ARCHIVE_SAS present: $HAS_ARCHIVE"
-            echo "- RESEND_API_KEY present: $HAS_EMAIL"
+            echo "- RESEND_API_KEY_2 present: $HAS_EMAIL"
             echo "- SDA_FROM present: $HAS_FROM"
             echo "- SDA_TO present: $HAS_TO"
             echo "[LinkedIn drafts]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/tree/main/data/sda/linkedin)"
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Authenticate GitHub App during manual diagnostics
+        if: github.event_name == 'workflow_dispatch' && inputs.dry_run && steps.config.outputs.app == 'true-true'
+        uses: actions/create-github-app-token@1b10c78c7865c340bc4f6099eb2f838309f1e8c3
+        with:
+          app-id: ${{ secrets.SDA_APP_ID }}
+          private-key: ${{ secrets.SDA_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
       - id: ingest
         name: Reconcile all quarters before proposing publication
         run: |
@@ -110,7 +122,7 @@ jobs:
         env:
           REVIEW_URL: ${{ steps.proposal.outputs.url }}
           RESULT: ${{ job.status }}
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_API_KEY_2: ${{ secrets.RESEND_API_KEY_2 }}
           SDA_FROM: ${{ secrets.SDA_FROM }}
           SDA_TO: ${{ secrets.SDA_TO }}
         run: python scripts/sda/ops.py notify

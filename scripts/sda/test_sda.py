@@ -65,3 +65,16 @@ class TestSda(unittest.TestCase):
                 self.assertIn(item['label'], post)
                 self.assertIn('📊', post)
                 self.assertNotRegex(post.lower(), r'chart|image|graphic')
+
+    def test_dedicated_sender(self):
+        from unittest.mock import patch
+        import ops
+        with patch.dict(ops.env, dict(
+            GITHUB_SERVER_URL='https://github.com', GITHUB_REPOSITORY='example/repo',
+            GITHUB_RUN_ID='1', SDA_FROM='sender@example.org', SDA_TO='alerts@example.org',
+            RESEND_API_KEY='website', RESEND_API_KEY_2='quarterly', RESULT='success'
+        )), patch('ops.urlopen') as send:
+            ops.notify()
+            request = send.call_args.args[0]
+            self.assertEqual(request.get_header('Authorization'), 'Bearer quarterly')
+            self.assertEqual(json.loads(request.data)['to'], ['alerts@example.org'])

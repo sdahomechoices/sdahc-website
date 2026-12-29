@@ -22,7 +22,7 @@ Configurá en GitHub Actions Secrets antes de activar la corrida real:
 
 * SDA_APP_ID y SDA_APP_PRIVATE_KEY de una GitHub App limitada a este repo con Contents y Pull requests en escritura. Su token temporal permite disparar CI sin aprobar ni fusionar.
 * SDA_ARCHIVE_SAS con URL HTTPS de un contenedor Azure Blob privado y SAS de creación. Cada objeto usa su hash y se escribe condicionalmente. Verificá expiración, retención e identidad del contenedor. El manifiesto guarda la fecha y la URL de cada original.
-* RESEND_API_KEY, SDA_FROM de un dominio verificado y SDA_TO del destinatario. Revisá también las notificaciones de fallos de Actions por si falla el correo.
+* RESEND_API_KEY_2, SDA_FROM de un dominio verificado y SDA_TO del destinatario. Revisá también las notificaciones de fallos de Actions por si falla el correo.
 
 ## Si se detiene
 
@@ -52,3 +52,5 @@ En GitHub, abrí Actions > SDA quarterly data > la última ejecución > Summary.
 El email de una nueva propuesta incluye un enlace al PR. Revisá el resumen, Files changed y la vista previa de Vercel. El botón Squash and merge en GitHub autoriza la publicación web. Una alerta de fallo enlaza a la ejecución para investigar. Si el servicio de correo no está disponible, consultá Actions directamente.
 
 Guardá como favorito [LinkedIn](https://github.com/sdahomechoices/sdahc-website/tree/main/data/sda/linkedin). El índice de textos se actualiza con cada merge. El repositorio es público. No incluyas material confidencial.
+
+Para el envío trimestral usá únicamente RESEND_API_KEY_2. Conservá la clave de la web por separado. Cuando ambos secretos de la app estén disponibles, el diagnóstico manual con dry_run solicita un token temporal limitado al repositorio para comprobar la instalación y los permisos. No crea PR ni envía correo. Si falta alguno, esa prueba se omite. Comprobá tanto Configuration como el resultado del paso Authenticate GitHub App.

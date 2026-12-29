@@ -40,7 +40,7 @@ def notify():
     data = {'from': env['SDA_FROM'], 'to':[env['SDA_TO']],
             'subject':'SDA quarterly data: '+env['RESULT'], 'text':message}
     req = Request('https://api.resend.com/emails',data=json.dumps(data).encode(),
-                  headers={'Authorization':'Bearer '+env['RESEND_API_KEY'],'Content-Type':'application/json'})
+                  headers={'Authorization':'Bearer '+env['RESEND_API_KEY_2'],'Content-Type':'application/json'})
     with urlopen(req,timeout=30):
         pass
 
