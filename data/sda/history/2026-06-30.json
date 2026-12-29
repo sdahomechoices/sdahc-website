@@ -5775,7 +5775,6 @@
     }
   },
   "alerts": [
-    "P.2 state sum minus national AUD 1",
     "WA P.5 Robust 39 -> 51"
   ],
   "unavailable": {

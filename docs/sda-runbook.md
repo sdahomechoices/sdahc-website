@@ -35,3 +35,12 @@ Configurá en GitHub Actions Secrets antes de activar la corrida real:
 ## Alcance
 
 Los datos actuales alimentan el mapa, fichas estatales, tablas de estadísticas y snapshot, listings, Dataset y llms.txt. La narrativa del informe original, su metodología, comparaciones antiguas y el PDF conservan su período. El diccionario está en data/sda/README.md. El histórico de revisión incluye cortes retenidos que no se deben citar como cifras publicadas.
+
+## Revisión humana y LinkedIn
+
+El cambio de junio y septiembre se autorizó por hash en reviews.json a la espera de aclaraciones de la NDIA. En P.2 se tolera hasta AUD 1 de diferencia absoluta entre suma estatal y total nacional y se registra el residuo. Una diferencia mayor detiene el proceso. Las demás alertas futuras siguen activas.
+
+1. Abrí Actions > SDA quarterly data > Run workflow y probá main con dry_run marcado. El modo de prueba no abre PR. Para una corrida normal se necesitan los secretos indicados arriba.
+2. Cuando llegue un nuevo PR, revisá data/sda/review.md, la vista previa y los checks. Aceptá solo excepciones justificadas en reviews.json. El merge publica la web por Vercel.
+3. Después de comprobar la fecha pública, abrí data/sda/linkedin/AAAA-MM-DD. Para cada tema copiá el archivo .txt, adjuntá su PNG y usá el archivo -alt.txt como texto alternativo. Seleccioná la página correcta en LinkedIn y publicá o programá. La creación de borradores es por plantilla, sin credenciales de LinkedIn.
+4. Para regenerar una campaña corregida, mové su carpeta anterior fuera de data/sda/linkedin y ejecutá python scripts/sda/social.py con las fuentes DejaVu Sans instaladas. Los paquetes ya generados se conservan entre corridas.
