@@ -26,6 +26,25 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r scripts/sda/requirements.txt
+      - name: Check configuration without exposing credentials
+        env:
+          HAS_APP_ID: ${{ secrets.SDA_APP_ID != '' }}
+          HAS_APP_KEY: ${{ secrets.SDA_APP_PRIVATE_KEY != '' }}
+          HAS_ARCHIVE: ${{ secrets.SDA_ARCHIVE_SAS != '' }}
+          HAS_EMAIL: ${{ secrets.RESEND_API_KEY != '' }}
+          HAS_FROM: ${{ secrets.SDA_FROM != '' }}
+          HAS_TO: ${{ secrets.SDA_TO != '' }}
+        run: |
+          {
+            echo '### Configuration (presence only)'
+            echo "- SDA_APP_ID present: $HAS_APP_ID"
+            echo "- SDA_APP_PRIVATE_KEY present: $HAS_APP_KEY"
+            echo "- SDA_ARCHIVE_SAS present: $HAS_ARCHIVE"
+            echo "- RESEND_API_KEY present: $HAS_EMAIL"
+            echo "- SDA_FROM present: $HAS_FROM"
+            echo "- SDA_TO present: $HAS_TO"
+            echo "[LinkedIn drafts]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/tree/main/data/sda/linkedin)"
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Install chart fonts
         run: sudo apt-get update -qq && sudo apt-get install -y fonts-dejavu-core
       - id: ingest
@@ -69,7 +88,8 @@ jobs:
           repositories: ${{ github.event.repository.name }}
           permission-contents: write
           permission-pull-requests: write
-      - name: Propose changes on a separate branch
+      - id: proposal
+        name: Propose changes on a separate branch
         if: steps.app.outcome == 'success'
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
@@ -84,10 +104,13 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Refresh verified SDA data"
           git push origin "HEAD:refs/heads/$branch"
-          gh pr create --head "$branch" --base main --title "Quarterly SDA update $branch" --body-file data/sda/review.md
+          pr=$(gh pr create --head "$branch" --base main --title "Quarterly SDA update $branch" --body-file data/sda/review.md)
+          echo "url=$pr" >> "$GITHUB_OUTPUT"
+          echo "[Review proposed changes]($pr)" >> "$GITHUB_STEP_SUMMARY"
       - name: Email results
-        if: always() && !inputs.dry_run && (failure() || steps.ingest.outputs.changed == 'true')
+        if: always() && !inputs.dry_run && (failure() || steps.proposal.outputs.url != '')
         env:
+          REVIEW_URL: ${{ steps.proposal.outputs.url }}
           RESULT: ${{ job.status }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           SDA_FROM: ${{ secrets.SDA_FROM }}

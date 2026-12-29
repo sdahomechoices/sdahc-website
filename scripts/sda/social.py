@@ -81,6 +81,29 @@ At {date}, the NDIA recorded {hps:,} High Physical Support dwellings out of {cou
             (dest/(slug+'.txt')).write_text(post)
             alt = f'{title}, Australia, {date}. {metric}. {subtitle}. '+', '.join(f'{k} {v:,}' for k,v in bars.items())+'.'
             (dest/(slug+'-alt.txt')).write_text(alt+'\n')
+    gallery(history)
+
+
+def gallery(history):
+    """A stable GitHub entry point for campaigns on main and PR branches."""
+    lines = ['# SDA Home Choices | LinkedIn', '',
+             'Review the figures against the [quarterly report](../review.md) before posting. '
+             'Use the text file for the caption and the alt text file for the image description. '
+             'Nothing here posts automatically.', '']
+    for item in reversed(history[1:]):
+        date = item['date']
+        lines += [f"## {item['label']} ({item['quarter']})", '',
+                  f"[NDIA Supplement P]({item['url']})", '',
+                  '| Enrolled dwellings | Design categories |', '|---|---|']
+        cards = []
+        for slug in ('01-stock','02-design'):
+            base = f'{date}/{slug}'
+            alt = (OUT/(base+'-alt.txt')).read_text().strip()
+            cards.append((f'![{alt}]({base}.png)',
+                          f'[Post text]({base}.txt) · [PNG]({base}.png?raw=true) · [Alt text]({base}-alt.txt)'))
+        lines.extend('| '+' | '.join(row)+' |' for row in zip(*cards))
+        lines.append('')
+    (OUT/'README.md').write_text('\n'.join(lines))
 
 
 if __name__ == '__main__':
