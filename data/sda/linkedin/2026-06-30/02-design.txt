@@ -1,10 +1,10 @@
 🏡 What share of Australia’s enrolled SDA dwellings falls into the High Physical Support category?
 
-At 30 June 2026, the NDIA recorded 7,173 High Physical Support dwellings out of 14,235 nationally. That’s 50.4% of enrolled stock.
+📊 At 30 June 2026, the NDIA recorded 7,173 High Physical Support dwellings out of 14,235 nationally. That’s 50.4% of enrolled stock.
 
-🔎 The chart breaks down all six categories, including 65 dwellings reported separately under Multi-Design Category. Each dwelling is counted once.
+🔎 The NDIA lists another 65 dwellings under Multi-Design Category. These are counted separately from the High Physical Support figure.
 
-Source: NDIA Supplement P, Table P.5, 30 June 2026
+📌 NDIA Supplement P, Table P.5, 30 June 2026
 https://dataresearch.ndis.gov.au/media/4570/download?attachment
 
 SDA Home Choices Research
